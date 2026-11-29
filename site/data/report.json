@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "synced_at": "2026-11-28T17:37:16.914908+00:00",
+  "synced_at": "2026-11-29T17:56:15.987591+00:00",
   "leagues": [
     {
       "id": "40298",
@@ -9,9 +9,38 @@
       "franchise_id": "0001",
       "players_checked": 52,
       "full_roster_count": 58,
-      "feed_timestamp": "1795885263",
-      "synced_at": "2026-11-28T17:37:16.914908+00:00",
+      "feed_timestamp": "1795974265",
+      "synced_at": "2026-11-29T17:56:15.987591+00:00",
       "alerts": [
+        {
+          "key": "40298:14251",
+          "player_id": "14251",
+          "name": "Blake Cashman",
+          "position": "LB",
+          "nfl_team": "MIN",
+          "league": "CFFL Dynasty",
+          "league_id": "40298",
+          "roster_status": "ROSTER",
+          "status": "Out",
+          "group": "action",
+          "details": "Back",
+          "expected_return": "Dec 6, 2026",
+          "source": "MyFantasyLeague injury feed",
+          "source_timestamp": "1795974265",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14251",
+          "lineup_role": "starter",
+          "status_change": {
+            "kind": "new"
+          },
+          "news": [
+            {
+              "title": "Blake Cashman: Won't play Sunday",
+              "published": "November 29, 2026",
+              "url": "https://www.rotowire.com/football/headlines/blake-cashman-injury-wont-play-sunday-650388",
+              "source": "RotoWire"
+            }
+          ]
+        },
         {
           "key": "40298:10948",
           "player_id": "10948",
@@ -26,7 +55,7 @@
           "details": "Coach's Decision",
           "expected_return": "Dec 6, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1795885263",
+          "source_timestamp": "1795974265",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=10948",
           "lineup_role": "bench",
           "news": [
@@ -52,7 +81,7 @@
           "details": "Coach's Decision",
           "expected_return": "Dec 6, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1795885263",
+          "source_timestamp": "1795974265",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17654",
           "lineup_role": "bench",
           "news": [
@@ -78,29 +107,29 @@
           "details": "Finger",
           "expected_return": "Dec 6, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1795885263",
+          "source_timestamp": "1795974265",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14073",
           "lineup_role": "bench",
           "news": [
             {
-              "title": "Josh Jacobs: Inactive in Week 12",
-              "published": "November 25, 2026",
-              "url": "https://www.rotowire.com/football/headlines/josh-jacobs-injury-inactive-in-week-12-649794",
+              "title": "Josh Jacobs: 'Expected' to return in Week 13",
+              "published": "November 29, 2026",
+              "url": "https://www.rotowire.com/football/headlines/josh-jacobs-injury-expected-to-return-in-week-13-650381",
               "source": "RotoWire"
             }
           ]
         }
       ],
       "lineup": {
-        "state": "submitted",
         "week": 12,
-        "checked_at": "2026-11-29T07:53:41.387335+00:00",
-        "starters_count": 17,
+        "state": "submitted",
+        "checked_at": "2026-11-29T17:56:15.987591+00:00",
         "warning": null,
-        "kickoff": null
+        "kickoff": null,
+        "starters_count": 17
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-11-29T07:53:44.358337+00:00"
+      "news_checked_at": "2026-11-29T17:56:15.987591+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
