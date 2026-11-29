@@ -1,14 +1,17 @@
 name: Automatic CFFL Out Starter Guard
 on:
   schedule:
-    # UTC hourly candidates; dynamic ESPN kickoff gate admits just one
-    # pregame check for the earliest Thursday and Sunday NFL games.
-    # Thursday UTC afternoon/evening, including holiday early games.
-    - cron: '0 14-23 * * 4'
-    # Thursday night in Saskatchewan crosses into Friday UTC.
-    - cron: '0 0-3 * * 5'
-    # Sunday, including early overseas kickoffs and normal NFL first slate.
-    - cron: '0 10-23 * * 0'
+    # Redundant off-the-hour checks every 10 minutes. GitHub schedules are
+    # best-effort and may be delayed or dropped; repeat before kickoff.
+    # The pinned guard still blocks LIVE when fewer than 10 minutes remain
+    # before the day's first game. Individual game locks are also enforced.
+    # Thursday, including early Thanksgiving starts (UTC-6).
+    - cron: '7,17,27,37,47,57 14-23 * * 4'
+    # Thursday evening Saskatchewan crosses into Friday UTC.
+    - cron: '7,17,27,37,47,57 0-3 * * 5'
+    # Sunday: 6:07 AM through 12:57 PM Saskatchewan to cover overseas
+    # and ordinary early kickoffs. Only pregame-window runs read MFL.
+    - cron: '7,17,27,37,47,57 12-18 * * 0'
   workflow_dispatch:
 
 permissions:
@@ -26,7 +29,7 @@ jobs:
       - name: Checkout reviewed and tested 2026 auto guard
         uses: actions/checkout@v4
         with:
-          ref: 17c28836395e8f3d4a6d31651ea1701fdb3a0528
+          ref: 3675ccc08d07d821448b0786d3fa6d95e1747191
           persist-credentials: false
       - name: Set up Python
         uses: actions/setup-python@v5
