@@ -1,33 +1,20 @@
 {
   "schema": 1,
   "season": 2026,
-  "week": 11,
-  "date": "2026-11-22",
-  "checked_at": "2026-11-23T05:49:11.368038+00:00",
-  "official_confirmed_at": "2026-11-23T05:49:11.368038+00:00",
-  "source": "https://www.nfl.com/news/nfl-week-11-inactives-players-ruled-out-sunday-2026-season",
+  "week": 12,
+  "date": "2026-11-29",
+  "checked_at": "2026-11-29T19:17:08.344973+00:00",
+  "official_confirmed_at": "2026-11-29T19:17:08.344973+00:00",
+  "source": "https://www.nfl.com/news/nfl-week-12-inactives-players-ruled-out-sunday-2026-season",
   "confirmed_teams": [
-    "ARI",
     "BAL",
-    "BUF",
-    "CAR",
-    "CHI",
-    "DAL",
-    "DEN",
-    "DET",
-    "JAX",
-    "KC",
-    "LAC",
-    "LV",
+    "CIN",
+    "HOU",
+    "IND",
     "MIA",
-    "MIN",
     "NO",
     "NYG",
-    "NYJ",
-    "PHI",
-    "PIT",
-    "TB",
-    "TEN"
+    "NYJ"
   ],
   "players": [
     {
@@ -37,28 +24,8 @@
       "nfl_team": "NYJ",
       "lineup_role": "starter",
       "state": "eligible",
-      "kickoff": "2026-11-22T21:05:00+00:00",
+      "kickoff": "2026-11-29T18:00:00+00:00",
       "injury_watch": false
-    },
-    {
-      "player_id": "14235",
-      "name": "Drue Tranquill",
-      "position": "LB",
-      "nfl_team": "KC",
-      "lineup_role": "starter",
-      "state": "eligible",
-      "kickoff": "2026-11-22T18:00:00+00:00",
-      "injury_watch": false
-    },
-    {
-      "player_id": "14910",
-      "name": "Brandon Jones",
-      "position": "S",
-      "nfl_team": "DEN",
-      "lineup_role": "bench",
-      "state": "inactive",
-      "kickoff": "2026-11-22T21:25:00+00:00",
-      "injury_watch": true
     },
     {
       "player_id": "16650",
@@ -66,58 +33,28 @@
       "position": "DE",
       "nfl_team": "MIN",
       "lineup_role": "starter",
-      "state": "eligible",
-      "kickoff": "2026-11-23T01:20:00+00:00",
+      "state": "pending",
+      "kickoff": "2026-11-29T18:00:00+00:00",
       "injury_watch": false
     },
     {
-      "player_id": "15287",
-      "name": "Amon-Ra St. Brown",
-      "position": "WR",
-      "nfl_team": "DET",
-      "lineup_role": "starter",
-      "state": "eligible",
-      "kickoff": "2026-11-22T18:00:00+00:00",
-      "injury_watch": false
-    },
-    {
-      "player_id": "16585",
-      "name": "Joe Milton",
-      "position": "QB",
-      "nfl_team": "PHI",
-      "lineup_role": "starter",
-      "state": "eligible",
-      "kickoff": "2026-11-22T18:00:00+00:00",
-      "injury_watch": false
-    },
-    {
-      "player_id": "16667",
-      "name": "Cedric Gray",
-      "position": "LB",
-      "nfl_team": "TEN",
-      "lineup_role": "starter",
-      "state": "eligible",
-      "kickoff": "2026-11-22T18:00:00+00:00",
-      "injury_watch": false
-    },
-    {
-      "player_id": "13671",
-      "name": "Mark Andrews",
-      "position": "TE",
-      "nfl_team": "BAL",
-      "lineup_role": "starter",
-      "state": "eligible",
-      "kickoff": "2026-11-22T18:00:00+00:00",
-      "injury_watch": false
-    },
-    {
-      "player_id": "17132",
-      "name": "Malaki Starks",
+      "player_id": "16245",
+      "name": "Jordan Battle",
       "position": "S",
-      "nfl_team": "BAL",
+      "nfl_team": "CIN",
       "lineup_role": "starter",
       "state": "eligible",
-      "kickoff": "2026-11-22T18:00:00+00:00",
+      "kickoff": "2026-11-29T18:00:00+00:00",
+      "injury_watch": false
+    },
+    {
+      "player_id": "15281",
+      "name": "Ja'Marr Chase",
+      "position": "WR",
+      "nfl_team": "CIN",
+      "lineup_role": "starter",
+      "state": "eligible",
+      "kickoff": "2026-11-29T18:00:00+00:00",
       "injury_watch": false
     },
     {
@@ -126,100 +63,53 @@
       "position": "LB",
       "nfl_team": "MIN",
       "lineup_role": "starter",
-      "state": "eligible",
-      "kickoff": "2026-11-23T01:20:00+00:00",
-      "injury_watch": false
-    },
-    {
-      "player_id": "14095",
-      "name": "Ty Johnson",
-      "position": "RB",
-      "nfl_team": "BUF",
-      "lineup_role": "starter",
-      "state": "eligible",
-      "kickoff": "2026-11-22T18:00:00+00:00",
-      "injury_watch": false
-    },
-    {
-      "player_id": "14983",
-      "name": "Tyler Bass",
-      "position": "PK",
-      "nfl_team": "BUF",
-      "lineup_role": "starter",
-      "state": "eligible",
-      "kickoff": "2026-11-22T18:00:00+00:00",
-      "injury_watch": false
-    },
-    {
-      "player_id": "17072",
-      "name": "Tre Harris",
-      "position": "WR",
-      "nfl_team": "LAC",
-      "lineup_role": "starter",
-      "state": "eligible",
-      "kickoff": "2026-11-22T21:05:00+00:00",
-      "injury_watch": false
-    },
-    {
-      "player_id": "17654",
-      "name": "Cole Payton",
-      "position": "QB",
-      "nfl_team": "PHI",
-      "lineup_role": "bench",
-      "state": "inactive",
-      "kickoff": "2026-11-22T18:00:00+00:00",
+      "state": "pending",
+      "kickoff": "2026-11-29T18:00:00+00:00",
       "injury_watch": true
     },
     {
-      "player_id": "14995",
-      "name": "Josh Metellus",
+      "player_id": "13113",
+      "name": "Deshaun Watson",
+      "position": "QB",
+      "nfl_team": "CLE",
+      "lineup_role": "starter",
+      "state": "pending",
+      "kickoff": "2026-11-30T01:20:00+00:00",
+      "injury_watch": false
+    },
+    {
+      "player_id": "17560",
+      "name": "Anthony Hill Jr.",
+      "position": "LB",
+      "nfl_team": "TEN",
+      "lineup_role": "starter",
+      "state": "pending",
+      "kickoff": "2026-11-29T18:00:00+00:00",
+      "injury_watch": false
+    },
+    {
+      "player_id": "17144",
+      "name": "Nick Emmanwori",
       "position": "S",
-      "nfl_team": "MIN",
+      "nfl_team": "SEA",
       "lineup_role": "starter",
-      "state": "eligible",
-      "kickoff": "2026-11-23T01:20:00+00:00",
+      "state": "pending",
+      "kickoff": "2026-11-29T21:25:00+00:00",
       "injury_watch": false
     },
     {
-      "player_id": "10948",
-      "name": "Case Keenum",
-      "position": "QB",
-      "nfl_team": "CHI",
-      "lineup_role": "bench",
-      "state": "inactive",
-      "kickoff": "2026-11-22T18:00:00+00:00",
-      "injury_watch": true
-    },
-    {
-      "player_id": "14157",
-      "name": "Quinnen Williams",
-      "position": "DT",
-      "nfl_team": "DAL",
+      "player_id": "16169",
+      "name": "Zach Charbonnet",
+      "position": "RB",
+      "nfl_team": "SEA",
       "lineup_role": "starter",
-      "state": "eligible",
-      "kickoff": "2026-11-22T18:00:00+00:00",
+      "state": "pending",
+      "kickoff": "2026-11-29T21:25:00+00:00",
       "injury_watch": false
     }
   ],
+  "pregame_news_checked_at": "2026-11-29T19:17:08.344973+00:00",
   "pending_batch": null,
-  "notified_keys": [
-    "2026-11-22-15287-eligible",
-    "2026-11-22-16667-eligible",
-    "2026-11-22-14235-eligible",
-    "2026-11-22-17132-eligible",
-    "2026-11-22-13671-eligible",
-    "2026-11-22-14157-eligible",
-    "2026-11-22-14095-eligible",
-    "2026-11-22-14983-eligible",
-    "2026-11-22-17560-eligible",
-    "2026-11-22-15708-eligible",
-    "2026-11-22-16585-eligible",
-    "2026-11-22-17072-eligible",
-    "2026-11-22-14910-inactive"
-  ],
-  "last_accepted": {
-    "run_id": "45085685337",
-    "count": 4,
-    "date": "2026-11-22"
-  }
+  "notified_keys": [],
+  "last_accepted": null
 }
