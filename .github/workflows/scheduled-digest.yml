@@ -1,5 +1,14 @@
 name: Scheduled Injury Email Delivery
 on:
+  # Independent recovery when GitHub drops or delays this workflow's cron.
+  # workflow_run events are raised for completed Actions jobs even when they
+  # used the built-in GITHUB_TOKEN to update the injury report.
+  workflow_run:
+    workflows:
+      - 'Injury Watch (read-only)'
+      - 'Refresh MFL Lineup Roles (read-only)'
+    types:
+      - completed
   workflow_dispatch:
   push:
     branches:
