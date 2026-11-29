@@ -1,0 +1,28 @@
+name: Validate Auto Guard Pregame Recovery (no writes)
+on:
+  push:
+    branches:
+      - auto-guard-pregame-recovery-2026
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-only:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Checkout candidate guard
+        uses: actions/checkout@v4
+      - name: Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run safety and integration tests without network or writes
+        run: |
+          python -m unittest discover -s tests -p 'test_auto_lineup_guard.py' -v
+          python -m unittest discover -s tests -p 'test_auto_lineup_integration.py' -v
+          python -m unittest discover -s tests -p 'test_native_mfl_lineup.py' -v
+          python -m unittest discover -s tests -p 'test_manual_lineup_test.py' -v
+          python -m unittest discover -s tests -p 'test_audit_log.py' -v
