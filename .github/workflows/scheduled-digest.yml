@@ -6,6 +6,9 @@ on:
       - main
     paths:
       - 'src/digest_delivery.py'
+      # Recovery route: a successful public injury refresh can initiate
+      # the missed summary even when GitHub drops its dedicated cron.
+      - 'site/data/report.json'
       - 'src/email_design.py'
       - 'src/notify.py'
       - 'tests/test_digest_delivery.py'
