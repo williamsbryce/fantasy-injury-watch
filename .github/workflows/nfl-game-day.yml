@@ -1,11 +1,21 @@
 name: Official NFL Game-Day Availability
 on:
+  # Independent recovery when GitHub drops or delays this workflow's cron.
+  # workflow_run events are raised for completed Actions jobs even when they
+  # used the built-in GITHUB_TOKEN to update the injury report.
+  workflow_run:
+    workflows:
+      - 'Injury Watch (read-only)'
+      - 'Refresh MFL Lineup Roles (read-only)'
+    types:
+      - completed
   workflow_dispatch:
   push:
     branches:
       - main
     paths:
       - 'src/nfl_game_day.py'
+      - 'site/data/report.json'
       - 'src/pregame_news.py'
       - 'tests/test_nfl_game_day.py'
       - 'tests/test_pregame_news.py'
