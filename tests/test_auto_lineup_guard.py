@@ -5,7 +5,7 @@ from decimal import Decimal
 from unittest.mock import patch
 from src.auto_lineup_policy import select_replacements, AutoLineupError
 from src.auto_lineup_schedule import check_due
-from src.auto_lineup_guard import live_allowed, check_injury_freshness
+from src.auto_lineup_guard import live_allowed, check_injury_freshness, notify_owner
 from src.recent_scores import parse_week_scores, rank_recent_weekly, RecentScoresError
 from src.mfl_native_lineup import prepare_post
 from src.manual_lineup_test import ManualSwapError
@@ -130,6 +130,40 @@ class RecentScoreTests(unittest.TestCase):
         ]}}), {"501": Decimal("12.25"), "502": Decimal("0")})
         with self.assertRaises(RecentScoresError):
             parse_week_scores({"playerScores": {}})
+
+
+class DeduplicatedOwnerEmailTests(unittest.TestCase):
+    def test_repeated_same_lineup_warning_uses_same_resend_key(self):
+        env = {
+            "RESEND_API_KEY": "test-key",
+            "ALERT_FROM": "sender@example.org",
+            "ALERT_TO": "recipient@example.org",
+        }
+        with patch("src.auto_lineup_guard.send_resend", return_value=True) as sender, \
+             patch("src.auto_lineup_guard.audit_guard"):
+            notify_owner(env, "BAWs Fantasy Injury Watch | Starter out",
+                         "Blake Cashman: no healthy LB bench replacement")
+            notify_owner(env, "BAWs Fantasy Injury Watch | Starter out",
+                         "Blake Cashman: no healthy LB bench replacement")
+            self.assertEqual(sender.call_count, 2)
+            keys = [call.kwargs["idempotency_key"] for call in sender.call_args_list]
+            self.assertEqual(keys[0], keys[1])
+            self.assertRegex(keys[0], r"^baw-guard-[a-f0-9]{24}$")
+
+    def test_different_lineup_outcomes_use_distinct_keys(self):
+        env = {
+            "RESEND_API_KEY": "test-key",
+            "ALERT_FROM": "sender@example.org",
+            "ALERT_TO": "recipient@example.org",
+        }
+        with patch("src.auto_lineup_guard.send_resend", return_value=True) as sender, \
+             patch("src.auto_lineup_guard.audit_guard"):
+            notify_owner(env, "BAWs Fantasy Injury Watch | Starter out", "Needs attention")
+            notify_owner(env, "BAWs Fantasy Injury Watch | Starter out", "Lineup changed")
+            self.assertNotEqual(
+                sender.call_args_list[0].kwargs["idempotency_key"],
+                sender.call_args_list[1].kwargs["idempotency_key"],
+            )
 
 
 class ScheduleAndAuthTests(unittest.TestCase):
