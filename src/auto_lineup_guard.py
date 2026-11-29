@@ -4,6 +4,7 @@ Default is DRY_RUN. LIVE is permitted only on a scheduled main-branch run
 with an explicit enable switch. A single guarded POST is followed by a
 new authenticated readback. Never automatically rollback or retry a write.
 """
+import hashlib
 import os
 import time
 from datetime import datetime, timezone
@@ -131,7 +132,16 @@ def notify_owner(env, subject, message):
     recipient = env.get("ALERT_TO") or ""
     if not (key and sender and recipient):
         raise AutoGuardFailure("Missing critical lineup email notification configuration")
-    send_resend(key, sender, recipient, subject, message)
+    # The same unresolved starter or transient failure may be rechecked
+    # several times before kickoff. Use a stable key to suppress repeated
+    # identical emails within Resend's 24-hour deduplication window.
+    fingerprint = hashlib.sha256(
+        (str(YEAR) + "|" + LEAGUE + "|" + subject + "|" + message).encode("utf-8")
+    ).hexdigest()[:24]
+    send_resend(
+        key, sender, recipient, subject, message,
+        idempotency_key="baw-guard-" + fingerprint,
+    )
     print("AUTO GUARD: alert email accepted by notification provider")
     audit_guard(
         env, "lineup-notification-email", "email", "success",
