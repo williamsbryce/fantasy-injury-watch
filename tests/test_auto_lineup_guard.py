@@ -138,7 +138,12 @@ class ScheduleAndAuthTests(unittest.TestCase):
         first = datetime(2026, 11, 22, 18, tzinfo=timezone.utc)
         schedule = {"TEN": first, "NYJ": first + timedelta(hours=3)}
         self.assertTrue(check_due(schedule, first - timedelta(minutes=60))["due"])
-        self.assertFalse(check_due(schedule, first - timedelta(minutes=20))["due"])
+        self.assertTrue(check_due(schedule, first - timedelta(minutes=90))["due"])
+        self.assertTrue(check_due(schedule, first - timedelta(minutes=20))["due"])
+        self.assertTrue(check_due(schedule, first - timedelta(minutes=140))["due"])
+        self.assertFalse(check_due(schedule, first - timedelta(minutes=150))["due"])
+        self.assertFalse(check_due(schedule, first - timedelta(minutes=10))["due"])
+        self.assertFalse(check_due(schedule, first + timedelta(minutes=31))["due"])
         self.assertFalse(check_due(schedule, first - timedelta(days=1))["due"])
 
     def test_thursday_game_window(self):
