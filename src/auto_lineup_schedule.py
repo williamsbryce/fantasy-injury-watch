@@ -36,10 +36,13 @@ def discover_current_nfl_week(year=2026):
 
 
 def check_due(schedule, now, *, force_dry_run=False):
-    """Check only on Thursday or Sunday, about an hour before first game.
+    """Recovery-friendly Thursday/Sunday checks before first kickoff.
 
-    Hourly cron combined with a half-open window of [35,95) minutes before kickoff
-    yields one nominal check on a game day, including London/holiday games.
+    Repeated GitHub cron attempts are allowed from 140 to more than 10
+    minutes before the earliest kickoff. This improves resilience to delayed
+    runs while still prohibiting any live automatic write once the first
+    game is nearly locked or has already started. The separate replacement
+    planner also enforces each individual player's NFL kickoff.
     """
     if not isinstance(schedule, dict) or now.tzinfo is None:
         raise NFLScheduleError("Validated schedule and timezone-aware now required")
@@ -55,7 +58,8 @@ def check_due(schedule, now, *, force_dry_run=False):
         return {"due": False, "reason": "no_games_today", "first_kickoff": None}
     first = games_today[0]
     minutes_to_first = (first - now).total_seconds() / 60
-    return {"due": 35 <= minutes_to_first < 95,
-            "reason": "pregame_window" if 35 <= minutes_to_first <= 95 else "not_pregame_window",
+    pregame = 10 < minutes_to_first <= 140
+    return {"due": pregame,
+            "reason": "pregame_window" if pregame else "not_pregame_window",
             "first_kickoff": first,
             "minutes_to_first": minutes_to_first}
