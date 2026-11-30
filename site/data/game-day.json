@@ -3,8 +3,8 @@
   "season": 2026,
   "week": 12,
   "date": "2026-11-29",
-  "checked_at": "2026-11-30T02:46:12.163824+00:00",
-  "official_confirmed_at": "2026-11-30T02:46:12.163824+00:00",
+  "checked_at": "2026-11-30T03:45:07.877995+00:00",
+  "official_confirmed_at": "2026-11-30T03:45:07.877995+00:00",
   "source": "https://www.nfl.com/news/nfl-week-12-inactives-players-ruled-out-sunday-2026-season",
   "confirmed_teams": [
     "BAL",
@@ -108,6 +108,16 @@
       "injury_watch": false
     },
     {
+      "player_id": "16432",
+      "name": "Emanuel Wilson",
+      "position": "RB",
+      "nfl_team": "SEA",
+      "lineup_role": "bench",
+      "state": "pending",
+      "kickoff": "2026-11-29T21:25:00+00:00",
+      "injury_watch": true
+    },
+    {
       "player_id": "16169",
       "name": "Zach Charbonnet",
       "position": "RB",
@@ -118,7 +128,7 @@
       "injury_watch": false
     }
   ],
-  "pregame_news_checked_at": "2026-11-30T02:46:12.163824+00:00",
+  "pregame_news_checked_at": "2026-11-30T03:45:07.877995+00:00",
   "pending_batch": null,
   "notified_keys": [],
   "last_accepted": null
