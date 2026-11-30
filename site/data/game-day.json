@@ -3,8 +3,8 @@
   "season": 2026,
   "week": 12,
   "date": "2026-11-29",
-  "checked_at": "2026-11-29T22:50:57.038962+00:00",
-  "official_confirmed_at": "2026-11-29T22:50:57.038962+00:00",
+  "checked_at": "2026-11-30T00:25:11.146584+00:00",
+  "official_confirmed_at": "2026-11-30T00:25:11.146584+00:00",
   "source": "https://www.nfl.com/news/nfl-week-12-inactives-players-ruled-out-sunday-2026-season",
   "confirmed_teams": [
     "BAL",
@@ -118,7 +118,7 @@
       "injury_watch": false
     }
   ],
-  "pregame_news_checked_at": "2026-11-29T22:50:57.038962+00:00",
+  "pregame_news_checked_at": "2026-11-30T00:25:11.146584+00:00",
   "pending_batch": null,
   "notified_keys": [],
   "last_accepted": null
