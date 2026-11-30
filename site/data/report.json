@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "synced_at": "2026-11-29T17:56:15.987591+00:00",
+  "synced_at": "2026-11-30T03:44:00.333013+00:00",
   "leagues": [
     {
       "id": "40298",
@@ -9,8 +9,8 @@
       "franchise_id": "0001",
       "players_checked": 52,
       "full_roster_count": 58,
-      "feed_timestamp": "1795974265",
-      "synced_at": "2026-11-29T17:56:15.987591+00:00",
+      "feed_timestamp": "1796000345",
+      "synced_at": "2026-11-30T03:44:00.333013+00:00",
       "alerts": [
         {
           "key": "40298:14251",
@@ -26,12 +26,9 @@
           "details": "Back",
           "expected_return": "Dec 6, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1795974265",
+          "source_timestamp": "1796000345",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14251",
           "lineup_role": "bench",
-          "status_change": {
-            "kind": "new"
-          },
           "news": [
             {
               "title": "Blake Cashman: Won't play Sunday",
@@ -55,7 +52,7 @@
           "details": "Coach's Decision",
           "expected_return": "Dec 6, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1795974265",
+          "source_timestamp": "1796000345",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=10948",
           "lineup_role": "bench",
           "news": [
@@ -81,7 +78,7 @@
           "details": "Coach's Decision",
           "expected_return": "Dec 6, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1795974265",
+          "source_timestamp": "1796000345",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17654",
           "lineup_role": "bench",
           "news": [
@@ -89,6 +86,35 @@
               "title": "Cole Payton: Emergency QB3 in Week 12",
               "published": "November 26, 2026",
               "url": "https://www.rotowire.com/football/headlines/cole-payton-injury-emergency-qb3-in-week-12-649949",
+              "source": "RotoWire"
+            }
+          ]
+        },
+        {
+          "key": "40298:16432",
+          "player_id": "16432",
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "nfl_team": "SEA",
+          "league": "CFFL Dynasty",
+          "league_id": "40298",
+          "roster_status": "ROSTER",
+          "status": "Out",
+          "group": "action",
+          "details": "Coach's Decision",
+          "expected_return": "Dec 7, 2026",
+          "source": "MyFantasyLeague injury feed",
+          "source_timestamp": "1796000345",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16432",
+          "lineup_role": "bench",
+          "status_change": {
+            "kind": "new"
+          },
+          "news": [
+            {
+              "title": "Emanuel Wilson: Healthy scratch again Sunday",
+              "published": "November 29, 2026",
+              "url": "https://www.rotowire.com/football/headlines/emanuel-wilson-injury-healthy-scratch-again-sunday-650467",
               "source": "RotoWire"
             }
           ]
@@ -107,7 +133,7 @@
           "details": "Finger",
           "expected_return": "Dec 6, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1795974265",
+          "source_timestamp": "1796000345",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14073",
           "lineup_role": "bench",
           "news": [
@@ -121,15 +147,15 @@
         }
       ],
       "lineup": {
-        "state": "submitted",
         "week": 12,
-        "checked_at": "2026-11-30T00:41:49.654584+00:00",
-        "starters_count": 17,
+        "state": "submitted",
+        "checked_at": "2026-11-30T03:44:00.333013+00:00",
         "warning": null,
-        "kickoff": null
+        "kickoff": null,
+        "starters_count": 17
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-11-30T00:41:55.678951+00:00"
+      "news_checked_at": "2026-11-30T03:44:00.333013+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
