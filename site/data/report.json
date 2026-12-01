@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "synced_at": "2026-11-30T13:51:25.760281+00:00",
+  "synced_at": "2026-12-01T05:51:29.516446+00:00",
   "leagues": [
     {
       "id": "40298",
@@ -9,9 +9,38 @@
       "franchise_id": "0001",
       "players_checked": 52,
       "full_roster_count": 58,
-      "feed_timestamp": "1796043663",
-      "synced_at": "2026-11-30T13:51:25.760281+00:00",
+      "feed_timestamp": "1796100423",
+      "synced_at": "2026-12-01T05:51:29.516446+00:00",
       "alerts": [
+        {
+          "key": "40298:13113",
+          "player_id": "13113",
+          "name": "Deshaun Watson",
+          "position": "QB",
+          "nfl_team": "CLE",
+          "league": "CFFL Dynasty",
+          "league_id": "40298",
+          "roster_status": "ROSTER",
+          "status": "Out",
+          "group": "action",
+          "details": "Knee - ACL",
+          "expected_return": "Feb 15, 2027",
+          "source": "MyFantasyLeague injury feed",
+          "source_timestamp": "1796100423",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=13113",
+          "lineup_role": "starter",
+          "status_change": {
+            "kind": "new"
+          },
+          "news": [
+            {
+              "title": "Deshaun Watson: Faces extended recovery",
+              "published": "November 30, 2026",
+              "url": "https://www.rotowire.com/football/headlines/deshaun-watson-injury-faces-extended-recovery-650707",
+              "source": "RotoWire"
+            }
+          ]
+        },
         {
           "key": "40298:14251",
           "player_id": "14251",
@@ -21,14 +50,18 @@
           "league": "CFFL Dynasty",
           "league_id": "40298",
           "roster_status": "ROSTER",
-          "status": "Out",
-          "group": "action",
+          "status": "Questionable",
+          "group": "watch",
           "details": "Back",
           "expected_return": "Dec 6, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796043663",
+          "source_timestamp": "1796100423",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14251",
           "lineup_role": "bench",
+          "status_change": {
+            "kind": "changed",
+            "previous": "Out"
+          },
           "news": [
             {
               "title": "Blake Cashman: Won't play Sunday",
@@ -39,79 +72,30 @@
           ]
         },
         {
-          "key": "40298:10948",
-          "player_id": "10948",
-          "name": "Case Keenum",
-          "position": "QB",
-          "nfl_team": "CHI",
+          "key": "40298:15789",
+          "player_id": "15789",
+          "name": "Christian Watson",
+          "position": "WR",
+          "nfl_team": "GBP",
           "league": "CFFL Dynasty",
           "league_id": "40298",
           "roster_status": "ROSTER",
-          "status": "Out",
-          "group": "action",
-          "details": "Coach's Decision",
+          "status": "Questionable",
+          "group": "watch",
+          "details": "Concussion",
           "expected_return": "Dec 6, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796043663",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=10948",
-          "lineup_role": "bench",
+          "source_timestamp": "1796100423",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=15789",
+          "lineup_role": "starter",
+          "status_change": {
+            "kind": "new"
+          },
           "news": [
             {
-              "title": "Case Keenum: Serving as emergency third quarterback again",
-              "published": "November 26, 2026",
-              "url": "https://www.rotowire.com/football/headlines/case-keenum-injury-serving-as-emergency-third-quarterback-again-649921",
-              "source": "RotoWire"
-            }
-          ]
-        },
-        {
-          "key": "40298:17654",
-          "player_id": "17654",
-          "name": "Cole Payton",
-          "position": "QB",
-          "nfl_team": "PHI",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "Out",
-          "group": "action",
-          "details": "Coach's Decision",
-          "expected_return": "Dec 6, 2026",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796043663",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17654",
-          "lineup_role": "bench",
-          "news": [
-            {
-              "title": "Cole Payton: Emergency QB3 in Week 12",
-              "published": "November 26, 2026",
-              "url": "https://www.rotowire.com/football/headlines/cole-payton-injury-emergency-qb3-in-week-12-649949",
-              "source": "RotoWire"
-            }
-          ]
-        },
-        {
-          "key": "40298:16432",
-          "player_id": "16432",
-          "name": "Emanuel Wilson",
-          "position": "RB",
-          "nfl_team": "SEA",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "Out",
-          "group": "action",
-          "details": "Coach's Decision",
-          "expected_return": "Dec 7, 2026",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796043663",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16432",
-          "lineup_role": "bench",
-          "news": [
-            {
-              "title": "Emanuel Wilson: Healthy scratch again Sunday",
-              "published": "November 29, 2026",
-              "url": "https://www.rotowire.com/football/headlines/emanuel-wilson-injury-healthy-scratch-again-sunday-650467",
+              "title": "Christian Watson: Remains in protocol, but progressing",
+              "published": "November 30, 2026",
+              "url": "https://www.rotowire.com/football/headlines/christian-watson-injury-remains-in-protocol-but-progressing-650689",
               "source": "RotoWire"
             }
           ]
@@ -125,14 +109,18 @@
           "league": "CFFL Dynasty",
           "league_id": "40298",
           "roster_status": "ROSTER",
-          "status": "Out",
-          "group": "action",
+          "status": "Questionable",
+          "group": "watch",
           "details": "Finger",
           "expected_return": "Dec 6, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796043663",
+          "source_timestamp": "1796100423",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14073",
           "lineup_role": "bench",
+          "status_change": {
+            "kind": "changed",
+            "previous": "Out"
+          },
           "news": [
             {
               "title": "Josh Jacobs: 'Expected' to return in Week 13",
@@ -141,18 +129,76 @@
               "source": "RotoWire"
             }
           ]
+        },
+        {
+          "key": "40298:13289",
+          "player_id": "13289",
+          "name": "Mack Hollins",
+          "position": "WR",
+          "nfl_team": "NEP",
+          "league": "CFFL Dynasty",
+          "league_id": "40298",
+          "roster_status": "ROSTER",
+          "status": "Questionable",
+          "group": "watch",
+          "details": "Ankle",
+          "expected_return": "Dec 6, 2026",
+          "source": "MyFantasyLeague injury feed",
+          "source_timestamp": "1796100423",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=13289",
+          "lineup_role": "bench",
+          "status_change": {
+            "kind": "new"
+          },
+          "news": [
+            {
+              "title": "Mack Hollins: Hurts ankle in Week 12",
+              "published": "November 29, 2026",
+              "url": "https://www.rotowire.com/football/headlines/mack-hollins-injury-hurts-ankle-in-week-12-650584",
+              "source": "RotoWire"
+            }
+          ]
+        },
+        {
+          "key": "40298:14157",
+          "player_id": "14157",
+          "name": "Quinnen Williams",
+          "position": "DT",
+          "nfl_team": "DAL",
+          "league": "CFFL Dynasty",
+          "league_id": "40298",
+          "roster_status": "ROSTER",
+          "status": "Questionable",
+          "group": "watch",
+          "details": "Back",
+          "expected_return": "Dec 7, 2026",
+          "source": "MyFantasyLeague injury feed",
+          "source_timestamp": "1796100423",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14157",
+          "lineup_role": "starter",
+          "status_change": {
+            "kind": "new"
+          },
+          "news": [
+            {
+              "title": "Quinnen Williams: Dealing with back spasms and strain",
+              "published": "November 27, 2026",
+              "url": "https://www.rotowire.com/football/headlines/quinnen-williams-injury-dealing-with-back-spasms-and-strain-650171",
+              "source": "RotoWire"
+            }
+          ]
         }
       ],
       "lineup": {
-        "state": "submitted",
         "week": 12,
-        "checked_at": "2026-11-30T14:18:55.559610+00:00",
-        "starters_count": 17,
+        "state": "submitted",
+        "checked_at": "2026-12-01T05:51:29.516446+00:00",
         "warning": null,
-        "kickoff": null
+        "kickoff": null,
+        "starters_count": 17
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-11-30T14:18:59.743216+00:00"
+      "news_checked_at": "2026-12-01T05:51:29.516446+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
