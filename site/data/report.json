@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "synced_at": "2026-12-04T14:57:22.218189+00:00",
+  "synced_at": "2026-12-04T22:33:28.435896+00:00",
   "leagues": [
     {
       "id": "40298",
@@ -9,9 +9,39 @@
       "franchise_id": "0001",
       "players_checked": 51,
       "full_roster_count": 58,
-      "feed_timestamp": "1796389264",
-      "synced_at": "2026-12-04T14:57:22.218189+00:00",
+      "feed_timestamp": "1796418063",
+      "synced_at": "2026-12-04T22:33:28.435896+00:00",
       "alerts": [
+        {
+          "key": "40298:14251",
+          "player_id": "14251",
+          "name": "Blake Cashman",
+          "position": "LB",
+          "nfl_team": "MIN",
+          "league": "CFFL Dynasty",
+          "league_id": "40298",
+          "roster_status": "ROSTER",
+          "status": "Out",
+          "group": "action",
+          "details": "Back",
+          "expected_return": "Dec 10, 2026",
+          "source": "MyFantasyLeague injury feed",
+          "source_timestamp": "1796418063",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14251",
+          "lineup_role": "bench",
+          "status_change": {
+            "kind": "changed",
+            "previous": "Questionable"
+          },
+          "news": [
+            {
+              "title": "Blake Cashman: Does not practice Wednesday",
+              "published": "December 2, 2026",
+              "url": "https://www.rotowire.com/football/headlines/blake-cashman-injury-does-not-practice-wednesday-651032",
+              "source": "RotoWire"
+            }
+          ]
+        },
         {
           "key": "40298:17112",
           "player_id": "17112",
@@ -26,7 +56,7 @@
           "details": "Neck",
           "expected_return": "Dec 6, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796389264",
+          "source_timestamp": "1796418063",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17112",
           "lineup_role": "starter",
           "news": [
@@ -34,32 +64,6 @@
               "title": "Abdul Carter: DNP Wednesday",
               "published": "December 2, 2026",
               "url": "https://www.rotowire.com/football/headlines/abdul-carter-injury-dnp-wednesday-651104",
-              "source": "RotoWire"
-            }
-          ]
-        },
-        {
-          "key": "40298:14251",
-          "player_id": "14251",
-          "name": "Blake Cashman",
-          "position": "LB",
-          "nfl_team": "MIN",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "Questionable",
-          "group": "watch",
-          "details": "Back",
-          "expected_return": "Dec 6, 2026",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796389264",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14251",
-          "lineup_role": "bench",
-          "news": [
-            {
-              "title": "Blake Cashman: Does not practice Wednesday",
-              "published": "December 2, 2026",
-              "url": "https://www.rotowire.com/football/headlines/blake-cashman-injury-does-not-practice-wednesday-651032",
               "source": "RotoWire"
             }
           ]
@@ -78,14 +82,14 @@
           "details": "Concussion",
           "expected_return": "Dec 6, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796389264",
+          "source_timestamp": "1796418063",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=15789",
           "lineup_role": "starter",
           "news": [
             {
-              "title": "Christian Watson: Logs limited practice Thursday",
-              "published": "December 3, 2026",
-              "url": "https://www.rotowire.com/football/headlines/christian-watson-injury-logs-limited-practice-thursday-651238",
+              "title": "Christian Watson: Listed as questionable",
+              "published": "December 4, 2026",
+              "url": "https://www.rotowire.com/football/headlines/christian-watson-injury-listed-as-questionable-651382",
               "source": "RotoWire"
             }
           ]
@@ -104,7 +108,7 @@
           "details": "Hip",
           "expected_return": "Dec 7, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796389264",
+          "source_timestamp": "1796418063",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=13164",
           "lineup_role": "bench",
           "news": [
@@ -130,14 +134,14 @@
           "details": "Hamstring",
           "expected_return": "Dec 6, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796389264",
+          "source_timestamp": "1796418063",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=12140",
           "lineup_role": "bench",
           "news": [
             {
-              "title": "Jameis Winston: Reps capped Thursday",
-              "published": "December 3, 2026",
-              "url": "https://www.rotowire.com/football/headlines/jameis-winston-injury-reps-capped-thursday-651222",
+              "title": "Jameis Winston: Cleared for Sunday",
+              "published": "December 4, 2026",
+              "url": "https://www.rotowire.com/football/headlines/jameis-winston-news-cleared-for-sunday-651410",
               "source": "RotoWire"
             }
           ]
@@ -156,40 +160,14 @@
           "details": "Finger",
           "expected_return": "Dec 6, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796389264",
+          "source_timestamp": "1796418063",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14073",
           "lineup_role": "starter",
           "news": [
             {
-              "title": "Josh Jacobs: Stays limited in practice",
-              "published": "December 3, 2026",
-              "url": "https://www.rotowire.com/football/headlines/josh-jacobs-injury-stays-limited-in-practice-651250",
-              "source": "RotoWire"
-            }
-          ]
-        },
-        {
-          "key": "40298:13289",
-          "player_id": "13289",
-          "name": "Mack Hollins",
-          "position": "WR",
-          "nfl_team": "NEP",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "Questionable",
-          "group": "watch",
-          "details": "Ankle",
-          "expected_return": "Dec 6, 2026",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796389264",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=13289",
-          "lineup_role": "bench",
-          "news": [
-            {
-              "title": "Mack Hollins: Remains limited Thursday",
-              "published": "December 3, 2026",
-              "url": "https://www.rotowire.com/football/headlines/mack-hollins-injury-remains-limited-thursday-651275",
+              "title": "Josh Jacobs: Listed as questionable",
+              "published": "December 4, 2026",
+              "url": "https://www.rotowire.com/football/headlines/josh-jacobs-injury-listed-as-questionable-651384",
               "source": "RotoWire"
             }
           ]
@@ -208,7 +186,7 @@
           "details": "Oblique",
           "expected_return": "Dec 7, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796389264",
+          "source_timestamp": "1796418063",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14157",
           "lineup_role": "bench",
           "news": [
@@ -234,22 +212,22 @@
           "details": "Back",
           "expected_return": "Dec 6, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796389264",
+          "source_timestamp": "1796418063",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17072",
           "lineup_role": "bench",
           "news": []
         }
       ],
       "lineup": {
-        "state": "submitted",
         "week": 13,
-        "checked_at": "2026-12-04T15:17:17.051882+00:00",
-        "starters_count": 17,
+        "state": "submitted",
+        "checked_at": "2026-12-04T22:33:28.435896+00:00",
         "warning": null,
-        "kickoff": null
+        "kickoff": null,
+        "starters_count": 17
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-04T15:17:21.575586+00:00"
+      "news_checked_at": "2026-12-04T22:33:28.435896+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
