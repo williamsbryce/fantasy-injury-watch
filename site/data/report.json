@@ -35,9 +35,9 @@
           },
           "news": [
             {
-              "title": "Blake Cashman: Does not practice Wednesday",
-              "published": "December 2, 2026",
-              "url": "https://www.rotowire.com/football/headlines/blake-cashman-injury-does-not-practice-wednesday-651032",
+              "title": "Blake Cashman: Ruled out for Sunday",
+              "published": "December 4, 2026",
+              "url": "https://www.rotowire.com/football/headlines/blake-cashman-injury-ruled-out-for-sunday-651444",
               "source": "RotoWire"
             }
           ]
@@ -61,9 +61,9 @@
           "lineup_role": "starter",
           "news": [
             {
-              "title": "Abdul Carter: DNP Wednesday",
-              "published": "December 2, 2026",
-              "url": "https://www.rotowire.com/football/headlines/abdul-carter-injury-dnp-wednesday-651104",
+              "title": "Abdul Carter: Questionable for Sunday",
+              "published": "December 4, 2026",
+              "url": "https://www.rotowire.com/football/headlines/abdul-carter-injury-questionable-for-sunday-651478",
               "source": "RotoWire"
             }
           ]
@@ -113,9 +113,9 @@
           "lineup_role": "bench",
           "news": [
             {
-              "title": "Cooper Kupp: Dealing with hip issue",
-              "published": "December 3, 2026",
-              "url": "https://www.rotowire.com/football/headlines/cooper-kupp-injury-dealing-with-hip-issue-651279",
+              "title": "Cooper Kupp: Downgrades to DNP on Friday",
+              "published": "December 4, 2026",
+              "url": "https://www.rotowire.com/football/headlines/cooper-kupp-injury-downgrades-to-dnp-on-friday-651445",
               "source": "RotoWire"
             }
           ]
@@ -227,7 +227,7 @@
         "kickoff": null
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-04T22:42:27.680023+00:00"
+      "news_checked_at": "2026-12-05T07:57:01.918234+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
