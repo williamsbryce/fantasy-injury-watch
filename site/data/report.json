@@ -1,17 +1,47 @@
 {
   "schema": 2,
-  "synced_at": "2026-12-06T07:42:01.003442+00:00",
+  "synced_at": "2026-12-06T22:53:23.622048+00:00",
   "leagues": [
     {
       "id": "40298",
       "name": "CFFL Dynasty",
       "platform": "MyFantasyLeague",
       "franchise_id": "0001",
-      "players_checked": 51,
+      "players_checked": 52,
       "full_roster_count": 58,
-      "feed_timestamp": "1796532423",
-      "synced_at": "2026-12-06T07:42:01.003442+00:00",
+      "feed_timestamp": "1796589848",
+      "synced_at": "2026-12-06T22:53:23.622048+00:00",
       "alerts": [
+        {
+          "key": "40298:17112",
+          "player_id": "17112",
+          "name": "Abdul Carter",
+          "position": "DE",
+          "nfl_team": "NYG",
+          "league": "CFFL Dynasty",
+          "league_id": "40298",
+          "roster_status": "ROSTER",
+          "status": "Out",
+          "group": "action",
+          "details": "Neck",
+          "expected_return": "Dec 13, 2026",
+          "source": "MyFantasyLeague injury feed",
+          "source_timestamp": "1796589848",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17112",
+          "lineup_role": "bench",
+          "status_change": {
+            "kind": "changed",
+            "previous": "Questionable"
+          },
+          "news": [
+            {
+              "title": "Abdul Carter: Won't play against San Francisco",
+              "published": "December 6, 2026",
+              "url": "https://www.rotowire.com/football/headlines/abdul-carter-injury-wont-play-against-san-francisco-651677",
+              "source": "RotoWire"
+            }
+          ]
+        },
         {
           "key": "40298:14251",
           "player_id": "14251",
@@ -26,7 +56,7 @@
           "details": "Back",
           "expected_return": "Dec 10, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796532423",
+          "source_timestamp": "1796589848",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14251",
           "lineup_role": "bench",
           "news": [
@@ -39,113 +69,74 @@
           ]
         },
         {
-          "key": "40298:17112",
-          "player_id": "17112",
-          "name": "Abdul Carter",
-          "position": "DE",
-          "nfl_team": "NYG",
+          "key": "40298:10948",
+          "player_id": "10948",
+          "name": "Case Keenum",
+          "position": "QB",
+          "nfl_team": "CHI",
           "league": "CFFL Dynasty",
           "league_id": "40298",
           "roster_status": "ROSTER",
-          "status": "Questionable",
-          "group": "watch",
-          "details": "Neck",
-          "expected_return": "Dec 6, 2026",
+          "status": "Out",
+          "group": "action",
+          "details": "Coach's Decision",
+          "expected_return": "Dec 13, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796532423",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17112",
+          "source_timestamp": "1796589848",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=10948",
           "lineup_role": "bench",
+          "status_change": {
+            "kind": "new"
+          },
           "news": [
             {
-              "title": "Abdul Carter: Won't play against San Francisco",
+              "title": "Case Keenum: Emergency QB again for Week 13",
               "published": "December 6, 2026",
-              "url": "https://www.rotowire.com/football/headlines/abdul-carter-injury-wont-play-against-san-francisco-651677",
+              "url": "https://www.rotowire.com/football/headlines/case-keenum-injury-emergency-qb-again-for-week-13-651672",
               "source": "RotoWire"
             }
           ]
         },
         {
-          "key": "40298:15789",
-          "player_id": "15789",
-          "name": "Christian Watson",
-          "position": "WR",
-          "nfl_team": "GBP",
+          "key": "40298:17654",
+          "player_id": "17654",
+          "name": "Cole Payton",
+          "position": "QB",
+          "nfl_team": "PHI",
           "league": "CFFL Dynasty",
           "league_id": "40298",
           "roster_status": "ROSTER",
-          "status": "Questionable",
-          "group": "watch",
-          "details": "Concussion",
-          "expected_return": "Dec 6, 2026",
+          "status": "Out",
+          "group": "action",
+          "details": "Coach's Decision",
+          "expected_return": "Dec 13, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796532423",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=15789",
-          "lineup_role": "starter",
-          "news": [
-            {
-              "title": "Christian Watson: Cleared to play Week 13",
-              "published": "December 6, 2026",
-              "url": "https://www.rotowire.com/football/headlines/christian-watson-news-cleared-to-play-week-13-651650",
-              "source": "RotoWire"
-            }
-          ]
-        },
-        {
-          "key": "40298:14073",
-          "player_id": "14073",
-          "name": "Josh Jacobs",
-          "position": "RB",
-          "nfl_team": "GBP",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "Questionable",
-          "group": "watch",
-          "details": "Finger",
-          "expected_return": "Dec 6, 2026",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796532423",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14073",
-          "lineup_role": "starter",
-          "news": [
-            {
-              "title": "Josh Jacobs: Cleared to play after two-game absence",
-              "published": "December 6, 2026",
-              "url": "https://www.rotowire.com/football/headlines/josh-jacobs-news-cleared-to-play-after-two-game-absence-651660",
-              "source": "RotoWire"
-            }
-          ]
-        },
-        {
-          "key": "40298:17072",
-          "player_id": "17072",
-          "name": "Tre Harris",
-          "position": "WR",
-          "nfl_team": "LAC",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "Questionable",
-          "group": "watch",
-          "details": "Back",
-          "expected_return": "Dec 6, 2026",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796532423",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17072",
+          "source_timestamp": "1796589848",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17654",
           "lineup_role": "bench",
-          "news": []
+          "status_change": {
+            "kind": "new"
+          },
+          "news": [
+            {
+              "title": "Cole Payton: Emergency QB3 once again",
+              "published": "December 6, 2026",
+              "url": "https://www.rotowire.com/football/headlines/cole-payton-injury-emergency-qb3-once-again-651736",
+              "source": "RotoWire"
+            }
+          ]
         }
       ],
       "lineup": {
-        "state": "submitted",
         "week": 13,
-        "checked_at": "2026-12-06T18:09:16.909006+00:00",
-        "starters_count": 17,
+        "state": "submitted",
+        "checked_at": "2026-12-06T22:53:23.622048+00:00",
         "warning": null,
-        "kickoff": null
+        "kickoff": null,
+        "starters_count": 17
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-06T18:09:22.765112+00:00"
+      "news_checked_at": "2026-12-06T22:53:23.622048+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
