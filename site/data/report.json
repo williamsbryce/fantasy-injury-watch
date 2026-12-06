@@ -54,7 +54,7 @@
           "source": "MyFantasyLeague injury feed",
           "source_timestamp": "1796532423",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17112",
-          "lineup_role": "starter",
+          "lineup_role": "bench",
           "news": [
             {
               "title": "Abdul Carter: Won't play against San Francisco",
@@ -139,13 +139,13 @@
       "lineup": {
         "state": "submitted",
         "week": 13,
-        "checked_at": "2026-12-06T08:03:45.982713+00:00",
+        "checked_at": "2026-12-06T18:09:16.909006+00:00",
         "starters_count": 17,
         "warning": null,
         "kickoff": null
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-06T17:57:33.397591+00:00"
+      "news_checked_at": "2026-12-06T18:09:22.765112+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
