@@ -3,7 +3,7 @@
   "season": 2026,
   "week": 13,
   "date": "2026-12-06",
-  "checked_at": "2026-12-06T07:43:01.618842+00:00",
+  "checked_at": "2026-12-06T08:04:18.075474+00:00",
   "official_confirmed_at": null,
   "source": "https://www.nfl.com/news/nfl-week-13-inactives-players-ruled-out-sunday-2026-season",
   "confirmed_teams": [],
@@ -169,7 +169,7 @@
       "injury_watch": true
     }
   ],
-  "pregame_news_checked_at": "2026-12-06T07:43:01.618842+00:00",
+  "pregame_news_checked_at": "2026-12-06T08:04:18.075474+00:00",
   "pending_batch": null,
   "notified_keys": [],
   "last_accepted": null
