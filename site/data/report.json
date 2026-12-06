@@ -57,9 +57,9 @@
           "lineup_role": "starter",
           "news": [
             {
-              "title": "Abdul Carter: Questionable for Sunday",
-              "published": "December 4, 2026",
-              "url": "https://www.rotowire.com/football/headlines/abdul-carter-injury-questionable-for-sunday-651478",
+              "title": "Abdul Carter: Won't play against San Francisco",
+              "published": "December 6, 2026",
+              "url": "https://www.rotowire.com/football/headlines/abdul-carter-injury-wont-play-against-san-francisco-651677",
               "source": "RotoWire"
             }
           ]
@@ -83,9 +83,9 @@
           "lineup_role": "starter",
           "news": [
             {
-              "title": "Christian Watson: On track to play Sunday",
-              "published": "December 5, 2026",
-              "url": "https://www.rotowire.com/football/headlines/christian-watson-injury-on-track-to-play-sunday-651560",
+              "title": "Christian Watson: Cleared to play Week 13",
+              "published": "December 6, 2026",
+              "url": "https://www.rotowire.com/football/headlines/christian-watson-news-cleared-to-play-week-13-651650",
               "source": "RotoWire"
             }
           ]
@@ -109,9 +109,9 @@
           "lineup_role": "starter",
           "news": [
             {
-              "title": "Josh Jacobs: Listed as questionable",
-              "published": "December 4, 2026",
-              "url": "https://www.rotowire.com/football/headlines/josh-jacobs-injury-listed-as-questionable-651384",
+              "title": "Josh Jacobs: Cleared to play after two-game absence",
+              "published": "December 6, 2026",
+              "url": "https://www.rotowire.com/football/headlines/josh-jacobs-news-cleared-to-play-after-two-game-absence-651660",
               "source": "RotoWire"
             }
           ]
@@ -145,7 +145,7 @@
         "kickoff": null
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-06T08:03:49.126711+00:00"
+      "news_checked_at": "2026-12-06T17:57:33.397591+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
