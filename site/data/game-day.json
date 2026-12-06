@@ -3,8 +3,8 @@
   "season": 2026,
   "week": 13,
   "date": "2026-12-06",
-  "checked_at": "2026-12-06T21:12:56.792609+00:00",
-  "official_confirmed_at": "2026-12-06T21:12:56.792609+00:00",
+  "checked_at": "2026-12-06T22:54:16.777139+00:00",
+  "official_confirmed_at": "2026-12-06T22:54:16.777139+00:00",
   "source": "https://www.nfl.com/news/nfl-week-13-inactives-players-ruled-out-sunday-2026-season",
   "confirmed_teams": [
     "ARI",
@@ -139,7 +139,7 @@
       "lineup_role": "starter",
       "state": "eligible",
       "kickoff": "2026-12-06T18:00:00+00:00",
-      "injury_watch": true
+      "injury_watch": false
     },
     {
       "player_id": "14983",
@@ -152,16 +152,6 @@
       "injury_watch": false
     },
     {
-      "player_id": "17072",
-      "name": "Tre Harris",
-      "position": "WR",
-      "nfl_team": "LAC",
-      "lineup_role": "bench",
-      "state": "eligible",
-      "kickoff": "2026-12-06T18:00:00+00:00",
-      "injury_watch": true
-    },
-    {
       "player_id": "17560",
       "name": "Anthony Hill Jr.",
       "position": "LB",
@@ -170,6 +160,16 @@
       "state": "eligible",
       "kickoff": "2026-12-06T18:00:00+00:00",
       "injury_watch": false
+    },
+    {
+      "player_id": "17654",
+      "name": "Cole Payton",
+      "position": "QB",
+      "nfl_team": "PHI",
+      "lineup_role": "bench",
+      "state": "inactive",
+      "kickoff": "2026-12-06T21:05:00+00:00",
+      "injury_watch": true
     },
     {
       "player_id": "16222",
@@ -182,6 +182,16 @@
       "injury_watch": false
     },
     {
+      "player_id": "10948",
+      "name": "Case Keenum",
+      "position": "QB",
+      "nfl_team": "CHI",
+      "lineup_role": "bench",
+      "state": "inactive",
+      "kickoff": "2026-12-06T18:00:00+00:00",
+      "injury_watch": true
+    },
+    {
       "player_id": "14073",
       "name": "Josh Jacobs",
       "position": "RB",
@@ -189,10 +199,10 @@
       "lineup_role": "starter",
       "state": "eligible",
       "kickoff": "2026-12-06T18:00:00+00:00",
-      "injury_watch": true
+      "injury_watch": false
     }
   ],
-  "pregame_news_checked_at": "2026-12-06T21:12:56.792609+00:00",
+  "pregame_news_checked_at": "2026-12-06T22:54:16.777139+00:00",
   "pending_batch": null,
   "notified_keys": [],
   "last_accepted": null
