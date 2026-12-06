@@ -3,10 +3,24 @@
   "season": 2026,
   "week": 13,
   "date": "2026-12-06",
-  "checked_at": "2026-12-06T08:04:18.075474+00:00",
-  "official_confirmed_at": null,
+  "checked_at": "2026-12-06T17:58:21.538354+00:00",
+  "official_confirmed_at": "2026-12-06T17:58:21.538354+00:00",
   "source": "https://www.nfl.com/news/nfl-week-13-inactives-players-ruled-out-sunday-2026-season",
-  "confirmed_teams": [],
+  "confirmed_teams": [
+    "ATL",
+    "CHI",
+    "CIN",
+    "CLE",
+    "DET",
+    "GB",
+    "JAX",
+    "LAC",
+    "NO",
+    "NYG",
+    "SF",
+    "TB",
+    "WSH"
+  ],
   "players": [
     {
       "player_id": "14782",
@@ -14,7 +28,7 @@
       "position": "QB",
       "nfl_team": "GB",
       "lineup_role": "starter",
-      "state": "pending",
+      "state": "eligible",
       "kickoff": "2026-12-06T18:00:00+00:00",
       "injury_watch": false
     },
@@ -44,7 +58,7 @@
       "position": "WR",
       "nfl_team": "DET",
       "lineup_role": "starter",
-      "state": "pending",
+      "state": "eligible",
       "kickoff": "2026-12-06T18:00:00+00:00",
       "injury_watch": false
     },
@@ -64,7 +78,7 @@
       "position": "S",
       "nfl_team": "CIN",
       "lineup_role": "starter",
-      "state": "pending",
+      "state": "eligible",
       "kickoff": "2026-12-06T18:00:00+00:00",
       "injury_watch": false
     },
@@ -74,7 +88,7 @@
       "position": "WR",
       "nfl_team": "CIN",
       "lineup_role": "starter",
-      "state": "pending",
+      "state": "eligible",
       "kickoff": "2026-12-06T18:00:00+00:00",
       "injury_watch": false
     },
@@ -93,8 +107,8 @@
       "name": "Abdul Carter",
       "position": "DE",
       "nfl_team": "NYG",
-      "lineup_role": "starter",
-      "state": "pending",
+      "lineup_role": "bench",
+      "state": "inactive",
       "kickoff": "2026-12-06T18:00:00+00:00",
       "injury_watch": true
     },
@@ -114,7 +128,7 @@
       "position": "WR",
       "nfl_team": "GB",
       "lineup_role": "starter",
-      "state": "pending",
+      "state": "eligible",
       "kickoff": "2026-12-06T18:00:00+00:00",
       "injury_watch": true
     },
@@ -134,7 +148,7 @@
       "position": "WR",
       "nfl_team": "LAC",
       "lineup_role": "bench",
-      "state": "pending",
+      "state": "eligible",
       "kickoff": "2026-12-06T18:00:00+00:00",
       "injury_watch": true
     },
@@ -154,7 +168,7 @@
       "position": "TE",
       "nfl_team": "GB",
       "lineup_role": "starter",
-      "state": "pending",
+      "state": "eligible",
       "kickoff": "2026-12-06T18:00:00+00:00",
       "injury_watch": false
     },
@@ -164,12 +178,12 @@
       "position": "RB",
       "nfl_team": "GB",
       "lineup_role": "starter",
-      "state": "pending",
+      "state": "eligible",
       "kickoff": "2026-12-06T18:00:00+00:00",
       "injury_watch": true
     }
   ],
-  "pregame_news_checked_at": "2026-12-06T08:04:18.075474+00:00",
+  "pregame_news_checked_at": "2026-12-06T17:58:21.538354+00:00",
   "pending_batch": null,
   "notified_keys": [],
   "last_accepted": null
