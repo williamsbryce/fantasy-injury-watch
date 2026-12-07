@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "synced_at": "2026-12-07T00:19:47.379527+00:00",
+  "synced_at": "2026-12-07T03:49:35.277717+00:00",
   "leagues": [
     {
       "id": "40298",
@@ -9,8 +9,8 @@
       "franchise_id": "0001",
       "players_checked": 52,
       "full_roster_count": 58,
-      "feed_timestamp": "1796601546",
-      "synced_at": "2026-12-07T00:19:47.379527+00:00",
+      "feed_timestamp": "1796605146",
+      "synced_at": "2026-12-07T03:49:35.277717+00:00",
       "alerts": [
         {
           "key": "40298:17112",
@@ -26,7 +26,7 @@
           "details": "Neck",
           "expected_return": "Dec 13, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796601546",
+          "source_timestamp": "1796605146",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17112",
           "lineup_role": "bench",
           "news": [
@@ -52,7 +52,7 @@
           "details": "Back",
           "expected_return": "Dec 10, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796601546",
+          "source_timestamp": "1796605146",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14251",
           "lineup_role": "bench",
           "news": [
@@ -78,7 +78,7 @@
           "details": "Coach's Decision",
           "expected_return": "Dec 13, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796601546",
+          "source_timestamp": "1796605146",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=10948",
           "lineup_role": "bench",
           "news": [
@@ -104,7 +104,7 @@
           "details": "Coach's Decision",
           "expected_return": "Dec 13, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796601546",
+          "source_timestamp": "1796605146",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17654",
           "lineup_role": "bench",
           "news": [
@@ -118,15 +118,15 @@
         }
       ],
       "lineup": {
-        "state": "submitted",
         "week": 13,
-        "checked_at": "2026-12-07T00:34:21.215606+00:00",
-        "starters_count": 17,
+        "state": "submitted",
+        "checked_at": "2026-12-07T03:49:35.277717+00:00",
         "warning": null,
-        "kickoff": null
+        "kickoff": null,
+        "starters_count": 17
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-07T00:34:27.586309+00:00"
+      "news_checked_at": "2026-12-07T03:49:35.277717+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
