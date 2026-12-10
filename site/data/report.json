@@ -31,9 +31,9 @@
           "lineup_role": "bench",
           "news": [
             {
-              "title": "Abdul Carter: Won't play against San Francisco",
-              "published": "December 6, 2026",
-              "url": "https://www.rotowire.com/football/headlines/abdul-carter-injury-wont-play-against-san-francisco-651677",
+              "title": "Abdul Carter: Limited practice Wednesday",
+              "published": "December 9, 2026",
+              "url": "https://www.rotowire.com/football/headlines/abdul-carter-injury-limited-practice-wednesday-652337",
               "source": "RotoWire"
             }
           ]
@@ -57,9 +57,9 @@
           "lineup_role": "bench",
           "news": [
             {
-              "title": "Blake Cashman: Limited again Tuesday",
-              "published": "December 8, 2026",
-              "url": "https://www.rotowire.com/football/headlines/blake-cashman-injury-limited-again-tuesday-652172",
+              "title": "Blake Cashman: Questionable to play Thursday",
+              "published": "December 9, 2026",
+              "url": "https://www.rotowire.com/football/headlines/blake-cashman-injury-questionable-to-play-thursday-652316",
               "source": "RotoWire"
             }
           ]
@@ -120,13 +120,13 @@
       "lineup": {
         "state": "submitted",
         "week": 14,
-        "checked_at": "2026-12-09T11:54:44.879179+00:00",
+        "checked_at": "2026-12-10T03:32:13.081291+00:00",
         "starters_count": 17,
         "warning": null,
         "kickoff": null
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-09T21:13:18.371890+00:00"
+      "news_checked_at": "2026-12-10T03:32:20.278807+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
