@@ -123,9 +123,9 @@
           },
           "news": [
             {
-              "title": "Christian Watson: Limited at walkthrough",
-              "published": "December 9, 2026",
-              "url": "https://www.rotowire.com/football/headlines/christian-watson-injury-limited-at-walkthrough-652302",
+              "title": "Christian Watson: Spotted at practice Thursday",
+              "published": "December 10, 2026",
+              "url": "https://www.rotowire.com/football/headlines/christian-watson-injury-spotted-at-practice-thursday-652444",
               "source": "RotoWire"
             }
           ]
@@ -241,15 +241,15 @@
         }
       ],
       "lineup": {
-        "week": 14,
         "state": "submitted",
-        "checked_at": "2026-12-10T09:45:21.421635+00:00",
+        "week": 14,
+        "checked_at": "2026-12-10T18:50:02.474391+00:00",
+        "starters_count": 17,
         "warning": null,
-        "kickoff": null,
-        "starters_count": 17
+        "kickoff": null
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-10T09:45:21.421635+00:00"
+      "news_checked_at": "2026-12-10T18:50:10.174880+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
