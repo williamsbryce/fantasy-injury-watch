@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "synced_at": "2026-12-11T05:56:14.220328+00:00",
+  "synced_at": "2026-12-11T11:57:34.578508+00:00",
   "leagues": [
     {
       "id": "40298",
@@ -10,7 +10,7 @@
       "players_checked": 53,
       "full_roster_count": 59,
       "feed_timestamp": "1796964423",
-      "synced_at": "2026-12-11T05:56:14.220328+00:00",
+      "synced_at": "2026-12-11T11:57:34.578508+00:00",
       "alerts": [
         {
           "key": "40298:17541",
@@ -29,10 +29,6 @@
           "source_timestamp": "1796964423",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17541",
           "lineup_role": "bench",
-          "status_change": {
-            "kind": "changed",
-            "previous": "Doubtful"
-          },
           "news": [
             {
               "title": "Barion Brown: Ruled out for Week 14",
@@ -193,15 +189,15 @@
         }
       ],
       "lineup": {
-        "state": "submitted",
         "week": 14,
-        "checked_at": "2026-12-11T11:06:40.026500+00:00",
-        "starters_count": 17,
+        "state": "submitted",
+        "checked_at": "2026-12-11T11:57:34.578508+00:00",
         "warning": null,
-        "kickoff": null
+        "kickoff": null,
+        "starters_count": 17
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-11T11:49:37.294179+00:00"
+      "news_checked_at": "2026-12-11T11:57:34.578508+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
