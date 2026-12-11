@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "synced_at": "2026-12-11T11:57:34.578508+00:00",
+  "synced_at": "2026-12-11T23:39:13.372440+00:00",
   "leagues": [
     {
       "id": "40298",
@@ -9,8 +9,8 @@
       "franchise_id": "0001",
       "players_checked": 53,
       "full_roster_count": 59,
-      "feed_timestamp": "1796964423",
-      "synced_at": "2026-12-11T11:57:34.578508+00:00",
+      "feed_timestamp": "1797030063",
+      "synced_at": "2026-12-11T23:39:13.372440+00:00",
       "alerts": [
         {
           "key": "40298:17541",
@@ -26,7 +26,7 @@
           "details": "Knee",
           "expected_return": "Dec 20, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796964423",
+          "source_timestamp": "1797030063",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17541",
           "lineup_role": "bench",
           "news": [
@@ -34,110 +34,6 @@
               "title": "Barion Brown: Ruled out for Week 14",
               "published": "December 10, 2026",
               "url": "https://www.rotowire.com/football/headlines/barion-brown-injury-ruled-out-for-week-14-652520",
-              "source": "RotoWire"
-            }
-          ]
-        },
-        {
-          "key": "40298:17112",
-          "player_id": "17112",
-          "name": "Abdul Carter",
-          "position": "DE",
-          "nfl_team": "NYG",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "Questionable",
-          "group": "watch",
-          "details": "Neck",
-          "expected_return": "Dec 13, 2026",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796964423",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17112",
-          "lineup_role": "bench",
-          "news": [
-            {
-              "title": "Abdul Carter: Limited practice Wednesday",
-              "published": "December 9, 2026",
-              "url": "https://www.rotowire.com/football/headlines/abdul-carter-injury-limited-practice-wednesday-652337",
-              "source": "RotoWire"
-            }
-          ]
-        },
-        {
-          "key": "40298:15789",
-          "player_id": "15789",
-          "name": "Christian Watson",
-          "position": "WR",
-          "nfl_team": "GBP",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "Questionable",
-          "group": "watch",
-          "details": "Ribs",
-          "expected_return": "Dec 13, 2026",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796964423",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=15789",
-          "lineup_role": "starter",
-          "news": [
-            {
-              "title": "Christian Watson: Still limited in practice",
-              "published": "December 10, 2026",
-              "url": "https://www.rotowire.com/football/headlines/christian-watson-injury-still-limited-in-practice-652497",
-              "source": "RotoWire"
-            }
-          ]
-        },
-        {
-          "key": "40298:16432",
-          "player_id": "16432",
-          "name": "Emanuel Wilson",
-          "position": "RB",
-          "nfl_team": "SEA",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "Questionable",
-          "group": "watch",
-          "details": "Shoulder",
-          "expected_return": "Dec 13, 2026",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796964423",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16432",
-          "lineup_role": "bench",
-          "news": [
-            {
-              "title": "Emanuel Wilson: Upgrades to limited practice",
-              "published": "December 10, 2026",
-              "url": "https://www.rotowire.com/football/headlines/emanuel-wilson-injury-upgrades-to-limited-practice-652513",
-              "source": "RotoWire"
-            }
-          ]
-        },
-        {
-          "key": "40298:17123",
-          "player_id": "17123",
-          "name": "Jihaad Campbell",
-          "position": "LB",
-          "nfl_team": "PHI",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "Questionable",
-          "group": "watch",
-          "details": "Knee",
-          "expected_return": "Dec 13, 2026",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796964423",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17123",
-          "lineup_role": "starter",
-          "news": [
-            {
-              "title": "Jihaad Campbell: Limited in Wednesday's estimation",
-              "published": "December 9, 2026",
-              "url": "https://www.rotowire.com/football/headlines/jihaad-campbell-injury-limited-in-wednesdays-estimation-652346",
               "source": "RotoWire"
             }
           ]
@@ -156,14 +52,14 @@
           "details": "Finger",
           "expected_return": "Dec 13, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796964423",
+          "source_timestamp": "1797030063",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14073",
           "lineup_role": "starter",
           "news": [
             {
-              "title": "Josh Jacobs: Another limited practice Thursday",
-              "published": "December 10, 2026",
-              "url": "https://www.rotowire.com/football/headlines/josh-jacobs-injury-another-limited-practice-thursday-652496",
+              "title": "Josh Jacobs: Listed as questionable",
+              "published": "December 11, 2026",
+              "url": "https://www.rotowire.com/football/headlines/josh-jacobs-injury-listed-as-questionable-652644",
               "source": "RotoWire"
             }
           ]
@@ -182,7 +78,7 @@
           "details": "Back",
           "expected_return": "Dec 13, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1796964423",
+          "source_timestamp": "1797030063",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17072",
           "lineup_role": "bench",
           "news": []
@@ -191,13 +87,13 @@
       "lineup": {
         "week": 14,
         "state": "submitted",
-        "checked_at": "2026-12-11T11:57:34.578508+00:00",
+        "checked_at": "2026-12-11T23:39:13.372440+00:00",
         "warning": null,
         "kickoff": null,
         "starters_count": 17
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-11T11:57:34.578508+00:00"
+      "news_checked_at": "2026-12-11T23:39:13.372440+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
