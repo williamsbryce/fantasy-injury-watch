@@ -193,15 +193,15 @@
         }
       ],
       "lineup": {
-        "week": 14,
         "state": "submitted",
-        "checked_at": "2026-12-11T05:56:14.220328+00:00",
+        "week": 14,
+        "checked_at": "2026-12-11T11:06:40.026500+00:00",
+        "starters_count": 17,
         "warning": null,
-        "kickoff": null,
-        "starters_count": 17
+        "kickoff": null
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-11T05:56:14.220328+00:00"
+      "news_checked_at": "2026-12-11T11:06:42.883831+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
