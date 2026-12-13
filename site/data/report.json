@@ -57,9 +57,9 @@
           "lineup_role": "starter",
           "news": [
             {
-              "title": "Josh Jacobs: Listed as questionable",
-              "published": "December 11, 2026",
-              "url": "https://www.rotowire.com/football/headlines/josh-jacobs-injury-listed-as-questionable-652644",
+              "title": "Josh Jacobs: 'Good to go' for Week 14",
+              "published": "December 13, 2026",
+              "url": "https://www.rotowire.com/football/headlines/josh-jacobs-injury-good-to-go-for-week-14-652859",
               "source": "RotoWire"
             }
           ]
@@ -85,15 +85,15 @@
         }
       ],
       "lineup": {
-        "week": 14,
         "state": "submitted",
-        "checked_at": "2026-12-13T05:59:11.667553+00:00",
+        "week": 14,
+        "checked_at": "2026-12-13T13:46:54.409976+00:00",
+        "starters_count": 17,
         "warning": null,
-        "kickoff": null,
-        "starters_count": 17
+        "kickoff": null
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-13T05:59:11.667553+00:00"
+      "news_checked_at": "2026-12-13T13:46:56.240953+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
