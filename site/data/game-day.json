@@ -3,10 +3,33 @@
   "season": 2026,
   "week": 14,
   "date": "2026-12-13",
-  "checked_at": "2026-12-13T13:47:35.457553+00:00",
-  "official_confirmed_at": null,
+  "checked_at": "2026-12-14T04:19:50.436494+00:00",
+  "official_confirmed_at": "2026-12-14T04:19:50.436494+00:00",
   "source": "https://www.nfl.com/news/nfl-week-14-inactives-players-ruled-out-sunday-2026-season",
-  "confirmed_teams": [],
+  "confirmed_teams": [
+    "BAL",
+    "BUF",
+    "CAR",
+    "CIN",
+    "DEN",
+    "GB",
+    "HOU",
+    "IND",
+    "KC",
+    "LAC",
+    "LAR",
+    "LV",
+    "MIA",
+    "NO",
+    "NYG",
+    "NYJ",
+    "PHI",
+    "SEA",
+    "SF",
+    "TB",
+    "TEN",
+    "WSH"
+  ],
   "players": [
     {
       "player_id": "14782",
@@ -14,7 +37,7 @@
       "position": "QB",
       "nfl_team": "GB",
       "lineup_role": "starter",
-      "state": "pending",
+      "state": "eligible",
       "kickoff": "2026-12-14T01:20:00+00:00",
       "injury_watch": false
     },
@@ -24,7 +47,7 @@
       "position": "LB",
       "nfl_team": "KC",
       "lineup_role": "starter",
-      "state": "pending",
+      "state": "eligible",
       "kickoff": "2026-12-13T18:00:00+00:00",
       "injury_watch": false
     },
@@ -34,7 +57,7 @@
       "position": "S",
       "nfl_team": "DEN",
       "lineup_role": "starter",
-      "state": "pending",
+      "state": "eligible",
       "kickoff": "2026-12-13T18:00:00+00:00",
       "injury_watch": false
     },
@@ -54,7 +77,7 @@
       "position": "QB",
       "nfl_team": "PHI",
       "lineup_role": "starter",
-      "state": "pending",
+      "state": "eligible",
       "kickoff": "2026-12-13T18:00:00+00:00",
       "injury_watch": false
     },
@@ -64,7 +87,7 @@
       "position": "S",
       "nfl_team": "CIN",
       "lineup_role": "starter",
-      "state": "pending",
+      "state": "eligible",
       "kickoff": "2026-12-13T18:00:00+00:00",
       "injury_watch": false
     },
@@ -74,7 +97,7 @@
       "position": "WR",
       "nfl_team": "CIN",
       "lineup_role": "starter",
-      "state": "pending",
+      "state": "eligible",
       "kickoff": "2026-12-13T18:00:00+00:00",
       "injury_watch": false
     },
@@ -84,7 +107,7 @@
       "position": "LB",
       "nfl_team": "PHI",
       "lineup_role": "starter",
-      "state": "pending",
+      "state": "eligible",
       "kickoff": "2026-12-13T18:00:00+00:00",
       "injury_watch": false
     },
@@ -94,7 +117,7 @@
       "position": "WR",
       "nfl_team": "GB",
       "lineup_role": "starter",
-      "state": "pending",
+      "state": "eligible",
       "kickoff": "2026-12-14T01:20:00+00:00",
       "injury_watch": false
     },
@@ -104,7 +127,7 @@
       "position": "PK",
       "nfl_team": "BUF",
       "lineup_role": "starter",
-      "state": "pending",
+      "state": "eligible",
       "kickoff": "2026-12-14T01:20:00+00:00",
       "injury_watch": false
     },
@@ -114,7 +137,7 @@
       "position": "WR",
       "nfl_team": "LAC",
       "lineup_role": "bench",
-      "state": "pending",
+      "state": "inactive",
       "kickoff": "2026-12-13T21:05:00+00:00",
       "injury_watch": true
     },
@@ -124,7 +147,7 @@
       "position": "LB",
       "nfl_team": "TEN",
       "lineup_role": "starter",
-      "state": "pending",
+      "state": "eligible",
       "kickoff": "2026-12-13T18:00:00+00:00",
       "injury_watch": false
     },
@@ -134,7 +157,7 @@
       "position": "WR",
       "nfl_team": "NO",
       "lineup_role": "bench",
-      "state": "pending",
+      "state": "inactive",
       "kickoff": "2026-12-13T18:00:00+00:00",
       "injury_watch": true
     },
@@ -144,9 +167,19 @@
       "position": "TE",
       "nfl_team": "GB",
       "lineup_role": "starter",
-      "state": "pending",
+      "state": "eligible",
       "kickoff": "2026-12-14T01:20:00+00:00",
       "injury_watch": false
+    },
+    {
+      "player_id": "10948",
+      "name": "Case Keenum",
+      "position": "QB",
+      "nfl_team": "CHI",
+      "lineup_role": "bench",
+      "state": "pending",
+      "kickoff": "2026-12-13T18:00:00+00:00",
+      "injury_watch": true
     },
     {
       "player_id": "14073",
@@ -154,7 +187,7 @@
       "position": "RB",
       "nfl_team": "GB",
       "lineup_role": "starter",
-      "state": "pending",
+      "state": "eligible",
       "kickoff": "2026-12-14T01:20:00+00:00",
       "injury_watch": true
     },
@@ -164,7 +197,7 @@
       "position": "RB",
       "nfl_team": "SEA",
       "lineup_role": "starter",
-      "state": "pending",
+      "state": "eligible",
       "kickoff": "2026-12-13T21:25:00+00:00",
       "injury_watch": false
     },
@@ -174,7 +207,7 @@
       "position": "DT",
       "nfl_team": "IND",
       "lineup_role": "starter",
-      "state": "pending",
+      "state": "eligible",
       "kickoff": "2026-12-13T18:00:00+00:00",
       "injury_watch": false
     },
@@ -184,12 +217,12 @@
       "position": "CB",
       "nfl_team": "CAR",
       "lineup_role": "starter",
-      "state": "pending",
+      "state": "eligible",
       "kickoff": "2026-12-13T18:00:00+00:00",
       "injury_watch": false
     }
   ],
-  "pregame_news_checked_at": "2026-12-13T13:47:35.457553+00:00",
+  "pregame_news_checked_at": "2026-12-14T04:19:50.436494+00:00",
   "pending_batch": null,
   "notified_keys": [],
   "last_accepted": null
