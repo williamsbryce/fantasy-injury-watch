@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "synced_at": "2026-12-13T21:48:32.145050+00:00",
+  "synced_at": "2026-12-14T10:15:37.266542+00:00",
   "leagues": [
     {
       "id": "40298",
@@ -9,8 +9,8 @@
       "franchise_id": "0001",
       "players_checked": 53,
       "full_roster_count": 59,
-      "feed_timestamp": "1797194644",
-      "synced_at": "2026-12-13T21:48:32.145050+00:00",
+      "feed_timestamp": "1797223623",
+      "synced_at": "2026-12-14T10:15:37.266542+00:00",
       "alerts": [
         {
           "key": "40298:17541",
@@ -26,7 +26,7 @@
           "details": "Knee",
           "expected_return": "Dec 20, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797194644",
+          "source_timestamp": "1797223623",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17541",
           "lineup_role": "bench",
           "news": [
@@ -52,12 +52,9 @@
           "details": "Coach's Decision",
           "expected_return": "Dec 19, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797194644",
+          "source_timestamp": "1797223623",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=10948",
           "lineup_role": "bench",
-          "status_change": {
-            "kind": "new"
-          },
           "news": [
             {
               "title": "Case Keenum: Emergency QB3 for Week 14",
@@ -81,52 +78,22 @@
           "details": "Back",
           "expected_return": "Dec 17, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797194644",
+          "source_timestamp": "1797223623",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17072",
           "lineup_role": "bench",
-          "status_change": {
-            "kind": "changed",
-            "previous": "Questionable"
-          },
           "news": []
-        },
-        {
-          "key": "40298:14073",
-          "player_id": "14073",
-          "name": "Josh Jacobs",
-          "position": "RB",
-          "nfl_team": "GBP",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "Questionable",
-          "group": "watch",
-          "details": "Finger",
-          "expected_return": "Dec 13, 2026",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797194644",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14073",
-          "lineup_role": "starter",
-          "news": [
-            {
-              "title": "Josh Jacobs: 'Good to go' for Week 14",
-              "published": "December 13, 2026",
-              "url": "https://www.rotowire.com/football/headlines/josh-jacobs-injury-good-to-go-for-week-14-652859",
-              "source": "RotoWire"
-            }
-          ]
         }
       ],
       "lineup": {
-        "state": "submitted",
         "week": 14,
-        "checked_at": "2026-12-14T05:51:42.459870+00:00",
-        "starters_count": 17,
+        "state": "submitted",
+        "checked_at": "2026-12-14T10:15:37.266542+00:00",
         "warning": null,
-        "kickoff": null
+        "kickoff": null,
+        "starters_count": 17
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-14T06:41:03.838060+00:00"
+      "news_checked_at": "2026-12-14T10:15:37.266542+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
