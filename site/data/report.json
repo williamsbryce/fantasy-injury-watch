@@ -28,7 +28,7 @@
           "source": "MyFantasyLeague injury feed",
           "source_timestamp": "1797253265",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17541",
-          "lineup_role": "bench",
+          "lineup_role": "unknown",
           "news": [
             {
               "title": "Barion Brown: Ruled out for Week 15",
@@ -54,7 +54,7 @@
           "source": "MyFantasyLeague injury feed",
           "source_timestamp": "1797253265",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=10948",
-          "lineup_role": "bench",
+          "lineup_role": "unknown",
           "news": []
         },
         {
@@ -73,20 +73,20 @@
           "source": "MyFantasyLeague injury feed",
           "source_timestamp": "1797253265",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17072",
-          "lineup_role": "bench",
+          "lineup_role": "unknown",
           "news": []
         }
       ],
       "lineup": {
-        "state": "submitted",
+        "state": "unknown",
         "week": 15,
-        "checked_at": "2026-12-16T11:54:26.957630+00:00",
-        "starters_count": 17,
+        "checked_at": "2026-12-16T21:21:16.153224+00:00",
+        "starters_count": null,
         "warning": null,
         "kickoff": null
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-16T17:21:27.067000+00:00"
+      "news_checked_at": "2026-12-16T21:21:17.854993+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
