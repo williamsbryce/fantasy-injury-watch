@@ -55,14 +55,7 @@
           "source_timestamp": "1797253265",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=10948",
           "lineup_role": "bench",
-          "news": [
-            {
-              "title": "Case Keenum: Emergency QB3 for Week 14",
-              "published": "December 13, 2026",
-              "url": "https://www.rotowire.com/football/headlines/case-keenum-injury-emergency-qb3-for-week-14-652925",
-              "source": "RotoWire"
-            }
-          ]
+          "news": []
         },
         {
           "key": "40298:17072",
@@ -93,7 +86,7 @@
         "kickoff": null
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-15T23:43:43.911926+00:00"
+      "news_checked_at": "2026-12-16T05:59:49.324870+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
