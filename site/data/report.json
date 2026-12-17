@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "synced_at": "2026-12-17T06:03:12.712297+00:00",
+  "synced_at": "2026-12-17T19:46:21.258837+00:00",
   "leagues": [
     {
       "id": "40298",
@@ -9,8 +9,8 @@
       "franchise_id": "0001",
       "players_checked": 53,
       "full_roster_count": 59,
-      "feed_timestamp": "1797482823",
-      "synced_at": "2026-12-17T06:03:12.712297+00:00",
+      "feed_timestamp": "1797534064",
+      "synced_at": "2026-12-17T19:46:21.258837+00:00",
       "alerts": [
         {
           "key": "40298:17541",
@@ -26,7 +26,7 @@
           "details": "Knee",
           "expected_return": "Dec 27, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797482823",
+          "source_timestamp": "1797534064",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17541",
           "lineup_role": "bench",
           "news": [
@@ -52,12 +52,9 @@
           "details": "Knee - MCL",
           "expected_return": "Feb 15, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797482823",
+          "source_timestamp": "1797534064",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16222",
           "lineup_role": "bench",
-          "status_change": {
-            "kind": "new"
-          },
           "news": [
             {
               "title": "Tucker Kraft: Expected back by training camp",
@@ -81,17 +78,43 @@
           "details": "Ankle",
           "expected_return": "Dec 20, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797482823",
+          "source_timestamp": "1797534064",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=13268",
           "lineup_role": "bench",
-          "status_change": {
-            "kind": "new"
-          },
           "news": [
             {
               "title": "Alex Anzalone: DNP due to ankle injury",
               "published": "December 16, 2026",
               "url": "https://www.rotowire.com/football/headlines/alex-anzalone-injury-dnp-due-to-ankle-injury-653631",
+              "source": "RotoWire"
+            }
+          ]
+        },
+        {
+          "key": "40298:15789",
+          "player_id": "15789",
+          "name": "Christian Watson",
+          "position": "WR",
+          "nfl_team": "GBP",
+          "league": "CFFL Dynasty",
+          "league_id": "40298",
+          "roster_status": "ROSTER",
+          "status": "Questionable",
+          "group": "watch",
+          "details": "Undisclosed",
+          "expected_return": "Dec 20, 2026",
+          "source": "MyFantasyLeague injury feed",
+          "source_timestamp": "1797534064",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=15789",
+          "lineup_role": "starter",
+          "status_change": {
+            "kind": "new"
+          },
+          "news": [
+            {
+              "title": "Christian Watson: In rehab area at Thursday's practice",
+              "published": "December 17, 2026",
+              "url": "https://www.rotowire.com/football/headlines/christian-watson-injury-in-rehab-area-at-thursdays-practice-653699",
               "source": "RotoWire"
             }
           ]
@@ -110,12 +133,9 @@
           "details": "Knee",
           "expected_return": "Dec 19, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797482823",
+          "source_timestamp": "1797534064",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17123",
           "lineup_role": "bench",
-          "status_change": {
-            "kind": "new"
-          },
           "news": [
             {
               "title": "Jihaad Campbell: Logs limited practice Wednesday",
@@ -139,17 +159,14 @@
           "details": "Finger",
           "expected_return": "Dec 20, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797482823",
+          "source_timestamp": "1797534064",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14073",
           "lineup_role": "starter",
-          "status_change": {
-            "kind": "new"
-          },
           "news": [
             {
-              "title": "Josh Jacobs: Dealing with pair of injuries",
-              "published": "December 16, 2026",
-              "url": "https://www.rotowire.com/football/headlines/josh-jacobs-injury-dealing-with-pair-of-injuries-653571",
+              "title": "Josh Jacobs: Missing practice due to illness",
+              "published": "December 17, 2026",
+              "url": "https://www.rotowire.com/football/headlines/josh-jacobs-injury-missing-practice-due-to-illness-653695",
               "source": "RotoWire"
             }
           ]
@@ -168,26 +185,22 @@
           "details": "Back",
           "expected_return": "Dec 17, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797482823",
+          "source_timestamp": "1797534064",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17072",
           "lineup_role": "bench",
-          "status_change": {
-            "kind": "changed",
-            "previous": "Out"
-          },
           "news": []
         }
       ],
       "lineup": {
-        "state": "submitted",
         "week": 15,
-        "checked_at": "2026-12-17T18:01:11.379593+00:00",
-        "starters_count": 17,
+        "state": "submitted",
+        "checked_at": "2026-12-17T19:46:21.258837+00:00",
         "warning": null,
-        "kickoff": null
+        "kickoff": null,
+        "starters_count": 17
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-17T18:01:14.033808+00:00"
+      "news_checked_at": "2026-12-17T19:46:21.258837+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
