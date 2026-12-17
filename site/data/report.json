@@ -31,9 +31,9 @@
           "lineup_role": "unknown",
           "news": [
             {
-              "title": "Barion Brown: Ruled out for Week 15",
-              "published": "December 14, 2026",
-              "url": "https://www.rotowire.com/football/headlines/barion-brown-injury-ruled-out-for-week-15-653259",
+              "title": "Barion Brown: Unable to practice Wednesday",
+              "published": "December 16, 2026",
+              "url": "https://www.rotowire.com/football/headlines/barion-brown-injury-unable-to-practice-wednesday-653632",
               "source": "RotoWire"
             }
           ]
@@ -80,13 +80,13 @@
       "lineup": {
         "state": "unknown",
         "week": 15,
-        "checked_at": "2026-12-16T21:21:16.153224+00:00",
+        "checked_at": "2026-12-17T01:53:53.858848+00:00",
         "starters_count": null,
         "warning": null,
         "kickoff": null
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-17T00:14:19.563779+00:00"
+      "news_checked_at": "2026-12-17T01:53:55.974670+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
