@@ -60,9 +60,9 @@
           },
           "news": [
             {
-              "title": "Tucker Kraft: Moved to injured reserve",
-              "published": "December 16, 2026",
-              "url": "https://www.rotowire.com/football/headlines/tucker-kraft-injury-moved-to-injured-reserve-653550",
+              "title": "Tucker Kraft: Expected back by training camp",
+              "published": "December 17, 2026",
+              "url": "https://www.rotowire.com/football/headlines/tucker-kraft-injury-expected-back-by-training-camp-653690",
               "source": "RotoWire"
             }
           ]
@@ -181,13 +181,13 @@
       "lineup": {
         "state": "submitted",
         "week": 15,
-        "checked_at": "2026-12-17T10:26:26.254937+00:00",
+        "checked_at": "2026-12-17T18:01:11.379593+00:00",
         "starters_count": 17,
         "warning": null,
         "kickoff": null
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-17T13:18:15.645187+00:00"
+      "news_checked_at": "2026-12-17T18:01:14.033808+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
