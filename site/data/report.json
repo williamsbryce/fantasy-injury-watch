@@ -128,9 +128,9 @@
           "lineup_role": "starter",
           "news": [
             {
-              "title": "Josh Jacobs: Missing practice due to illness",
-              "published": "December 17, 2026",
-              "url": "https://www.rotowire.com/football/headlines/josh-jacobs-injury-missing-practice-due-to-illness-653695",
+              "title": "Josh Jacobs: Returns to practice Friday",
+              "published": "December 18, 2026",
+              "url": "https://www.rotowire.com/football/headlines/josh-jacobs-injury-returns-to-practice-friday-653858",
               "source": "RotoWire"
             }
           ]
@@ -163,15 +163,15 @@
         }
       ],
       "lineup": {
-        "week": 15,
         "state": "submitted",
-        "checked_at": "2026-12-18T17:44:22.030560+00:00",
+        "week": 15,
+        "checked_at": "2026-12-18T19:59:28.294042+00:00",
+        "starters_count": 17,
         "warning": null,
-        "kickoff": null,
-        "starters_count": 17
+        "kickoff": null
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-18T17:44:22.030560+00:00"
+      "news_checked_at": "2026-12-18T19:59:30.559343+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
