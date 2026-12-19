@@ -31,9 +31,9 @@
           "lineup_role": "bench",
           "news": [
             {
-              "title": "Barion Brown: Unable to practice Wednesday",
-              "published": "December 16, 2026",
-              "url": "https://www.rotowire.com/football/headlines/barion-brown-injury-unable-to-practice-wednesday-653632",
+              "title": "Barion Brown: Won't suit up Sunday",
+              "published": "December 18, 2026",
+              "url": "https://www.rotowire.com/football/headlines/barion-brown-injury-wont-suit-up-sunday-653946",
               "source": "RotoWire"
             }
           ]
@@ -102,9 +102,9 @@
           "lineup_role": "bench",
           "news": [
             {
-              "title": "Alex Anzalone: DNP due to ankle injury",
-              "published": "December 16, 2026",
-              "url": "https://www.rotowire.com/football/headlines/alex-anzalone-injury-dnp-due-to-ankle-injury-653631",
+              "title": "Alex Anzalone: Tagged as questionable for Week 15",
+              "published": "December 18, 2026",
+              "url": "https://www.rotowire.com/football/headlines/alex-anzalone-injury-tagged-as-questionable-for-week-15-653948",
               "source": "RotoWire"
             }
           ]
@@ -163,15 +163,15 @@
         }
       ],
       "lineup": {
-        "week": 15,
         "state": "submitted",
-        "checked_at": "2026-12-18T22:05:41.502450+00:00",
+        "week": 15,
+        "checked_at": "2026-12-19T00:51:30.644893+00:00",
+        "starters_count": 17,
         "warning": null,
-        "kickoff": null,
-        "starters_count": 17
+        "kickoff": null
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-18T22:05:41.502450+00:00"
+      "news_checked_at": "2026-12-19T00:51:43.343590+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
