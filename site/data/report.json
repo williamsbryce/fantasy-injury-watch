@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "synced_at": "2026-12-18T22:05:41.502450+00:00",
+  "synced_at": "2026-12-19T05:21:56.555720+00:00",
   "leagues": [
     {
       "id": "40298",
@@ -9,8 +9,8 @@
       "franchise_id": "0001",
       "players_checked": 53,
       "full_roster_count": 59,
-      "feed_timestamp": "1797627664",
-      "synced_at": "2026-12-18T22:05:41.502450+00:00",
+      "feed_timestamp": "1797655624",
+      "synced_at": "2026-12-19T05:21:56.555720+00:00",
       "alerts": [
         {
           "key": "40298:17541",
@@ -26,7 +26,7 @@
           "details": "Knee",
           "expected_return": "Dec 27, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797627664",
+          "source_timestamp": "1797655624",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17541",
           "lineup_role": "bench",
           "news": [
@@ -52,7 +52,7 @@
           "details": "Back",
           "expected_return": "Dec 27, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797627664",
+          "source_timestamp": "1797655624",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17072",
           "lineup_role": "bench",
           "news": []
@@ -71,7 +71,7 @@
           "details": "Knee - MCL",
           "expected_return": "Feb 15, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797627664",
+          "source_timestamp": "1797655624",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16222",
           "lineup_role": "bench",
           "news": [
@@ -97,7 +97,7 @@
           "details": "Ankle",
           "expected_return": "Dec 20, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797627664",
+          "source_timestamp": "1797655624",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=13268",
           "lineup_role": "bench",
           "news": [
@@ -105,32 +105,6 @@
               "title": "Alex Anzalone: Tagged as questionable for Week 15",
               "published": "December 18, 2026",
               "url": "https://www.rotowire.com/football/headlines/alex-anzalone-injury-tagged-as-questionable-for-week-15-653948",
-              "source": "RotoWire"
-            }
-          ]
-        },
-        {
-          "key": "40298:14073",
-          "player_id": "14073",
-          "name": "Josh Jacobs",
-          "position": "RB",
-          "nfl_team": "GBP",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "Questionable",
-          "group": "watch",
-          "details": "Finger",
-          "expected_return": "Dec 20, 2026",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797627664",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14073",
-          "lineup_role": "starter",
-          "news": [
-            {
-              "title": "Josh Jacobs: Returns to practice Friday",
-              "published": "December 18, 2026",
-              "url": "https://www.rotowire.com/football/headlines/josh-jacobs-injury-returns-to-practice-friday-653858",
               "source": "RotoWire"
             }
           ]
@@ -149,7 +123,7 @@
           "details": "Knee",
           "expected_return": "Dec 19, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797627664",
+          "source_timestamp": "1797655624",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16169",
           "lineup_role": "starter",
           "news": [
@@ -163,15 +137,15 @@
         }
       ],
       "lineup": {
-        "state": "submitted",
         "week": 15,
-        "checked_at": "2026-12-19T00:51:30.644893+00:00",
-        "starters_count": 17,
+        "state": "submitted",
+        "checked_at": "2026-12-19T05:21:56.555720+00:00",
         "warning": null,
-        "kickoff": null
+        "kickoff": null,
+        "starters_count": 17
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-19T00:51:43.343590+00:00"
+      "news_checked_at": "2026-12-19T05:21:56.555720+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
