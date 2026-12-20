@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-20T17:11:10+00:00",
+  "updated_at": "2026-12-20T17:11:11+00:00",
   "events": [
+    {
+      "id": "50654923978-lineup-notification-email",
+      "timestamp": "2026-12-20T17:11:11+00:00",
+      "kind": "email",
+      "status": "success",
+      "title": "Lineup notification email accepted",
+      "detail": "Resend accepted a lineup safety notification. Inbox delivery is not verified.",
+      "run_url": "https://github.com/williamsbryce/fantasy-injury-watch/actions/runs/50654923978"
+    },
     {
       "id": "50654923978-guard-error",
       "timestamp": "2026-12-20T17:11:10+00:00",
