@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-18T00:44:08+00:00",
+  "updated_at": "2026-12-20T17:11:10+00:00",
   "events": [
+    {
+      "id": "50654923978-guard-error",
+      "timestamp": "2026-12-20T17:11:10+00:00",
+      "kind": "system",
+      "status": "attention",
+      "title": "Pregame guard needs attention",
+      "detail": "Week 15: an automated safety check could not be completed.",
+      "run_url": "https://github.com/williamsbryce/fantasy-injury-watch/actions/runs/50654923978"
+    },
     {
       "id": "50194924101-digest-20261217",
       "timestamp": "2026-12-18T00:44:08+00:00",
