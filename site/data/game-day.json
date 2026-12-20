@@ -3,8 +3,8 @@
   "season": 2026,
   "week": 15,
   "date": "2026-12-20",
-  "checked_at": "2026-12-20T17:40:20.887895+00:00",
-  "official_confirmed_at": "2026-12-20T17:40:20.887895+00:00",
+  "checked_at": "2026-12-20T19:32:42.978870+00:00",
+  "official_confirmed_at": "2026-12-20T19:32:42.978870+00:00",
   "source": "https://www.nfl.com/news/nfl-week-15-inactives-players-ruled-out-sunday-2026-season",
   "confirmed_teams": [
     "BAL",
@@ -130,16 +130,6 @@
       "injury_watch": false
     },
     {
-      "player_id": "13268",
-      "name": "Alex Anzalone",
-      "position": "LB",
-      "nfl_team": "TB",
-      "lineup_role": "bench",
-      "state": "pending",
-      "kickoff": "2026-12-20T18:00:00+00:00",
-      "injury_watch": true
-    },
-    {
       "player_id": "17560",
       "name": "Anthony Hill Jr.",
       "position": "LB",
@@ -210,7 +200,7 @@
       "injury_watch": false
     }
   ],
-  "pregame_news_checked_at": "2026-12-20T17:40:20.887895+00:00",
+  "pregame_news_checked_at": "2026-12-20T19:32:42.978870+00:00",
   "pending_batch": null,
   "notified_keys": [],
   "last_accepted": null
