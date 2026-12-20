@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "synced_at": "2026-12-20T05:11:33.509429+00:00",
+  "synced_at": "2026-12-20T12:28:22.847259+00:00",
   "leagues": [
     {
       "id": "40298",
@@ -10,7 +10,7 @@
       "players_checked": 53,
       "full_roster_count": 59,
       "feed_timestamp": "1797742024",
-      "synced_at": "2026-12-20T05:11:33.509429+00:00",
+      "synced_at": "2026-12-20T12:28:22.847259+00:00",
       "alerts": [
         {
           "key": "40298:17541",
@@ -28,7 +28,7 @@
           "source": "MyFantasyLeague injury feed",
           "source_timestamp": "1797742024",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17541",
-          "lineup_role": "unknown",
+          "lineup_role": "bench",
           "news": [
             {
               "title": "Barion Brown: Won't suit up Sunday",
@@ -54,10 +54,7 @@
           "source": "MyFantasyLeague injury feed",
           "source_timestamp": "1797742024",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=10948",
-          "lineup_role": "unknown",
-          "status_change": {
-            "kind": "new"
-          },
+          "lineup_role": "bench",
           "news": [
             {
               "title": "Case Keenum: Serving as emergency QB again in Week 15",
@@ -83,10 +80,7 @@
           "source": "MyFantasyLeague injury feed",
           "source_timestamp": "1797742024",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17654",
-          "lineup_role": "unknown",
-          "status_change": {
-            "kind": "new"
-          },
+          "lineup_role": "bench",
           "news": [
             {
               "title": "Cole Payton: Emergency QB3 vs. Seattle",
@@ -112,7 +106,7 @@
           "source": "MyFantasyLeague injury feed",
           "source_timestamp": "1797742024",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17072",
-          "lineup_role": "unknown",
+          "lineup_role": "bench",
           "news": []
         },
         {
@@ -131,7 +125,7 @@
           "source": "MyFantasyLeague injury feed",
           "source_timestamp": "1797742024",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16222",
-          "lineup_role": "unknown",
+          "lineup_role": "bench",
           "news": [
             {
               "title": "Tucker Kraft: Expected back by training camp",
@@ -157,7 +151,7 @@
           "source": "MyFantasyLeague injury feed",
           "source_timestamp": "1797742024",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=13268",
-          "lineup_role": "unknown",
+          "lineup_role": "bench",
           "news": [
             {
               "title": "Alex Anzalone: Tagged as questionable for Week 15",
@@ -169,15 +163,15 @@
         }
       ],
       "lineup": {
-        "state": "unknown",
         "week": 15,
-        "checked_at": "2026-12-20T05:33:18.729926+00:00",
-        "starters_count": null,
+        "state": "submitted",
+        "checked_at": "2026-12-20T12:28:22.847259+00:00",
         "warning": null,
-        "kickoff": null
+        "kickoff": null,
+        "starters_count": 17
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-20T05:33:21.019515+00:00"
+      "news_checked_at": "2026-12-20T12:28:22.847259+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
