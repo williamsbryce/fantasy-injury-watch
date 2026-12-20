@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "synced_at": "2026-12-19T05:21:56.555720+00:00",
+  "synced_at": "2026-12-20T05:11:33.509429+00:00",
   "leagues": [
     {
       "id": "40298",
@@ -9,8 +9,8 @@
       "franchise_id": "0001",
       "players_checked": 53,
       "full_roster_count": 59,
-      "feed_timestamp": "1797655624",
-      "synced_at": "2026-12-19T05:21:56.555720+00:00",
+      "feed_timestamp": "1797742024",
+      "synced_at": "2026-12-20T05:11:33.509429+00:00",
       "alerts": [
         {
           "key": "40298:17541",
@@ -26,7 +26,7 @@
           "details": "Knee",
           "expected_return": "Dec 27, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797655624",
+          "source_timestamp": "1797742024",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17541",
           "lineup_role": "bench",
           "news": [
@@ -34,6 +34,64 @@
               "title": "Barion Brown: Won't suit up Sunday",
               "published": "December 18, 2026",
               "url": "https://www.rotowire.com/football/headlines/barion-brown-injury-wont-suit-up-sunday-653946",
+              "source": "RotoWire"
+            }
+          ]
+        },
+        {
+          "key": "40298:10948",
+          "player_id": "10948",
+          "name": "Case Keenum",
+          "position": "QB",
+          "nfl_team": "CHI",
+          "league": "CFFL Dynasty",
+          "league_id": "40298",
+          "roster_status": "ROSTER",
+          "status": "Out",
+          "group": "action",
+          "details": "Coach's Decision",
+          "expected_return": "Dec 25, 2026",
+          "source": "MyFantasyLeague injury feed",
+          "source_timestamp": "1797742024",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=10948",
+          "lineup_role": "bench",
+          "status_change": {
+            "kind": "new"
+          },
+          "news": [
+            {
+              "title": "Case Keenum: Serving as emergency QB again in Week 15",
+              "published": "December 19, 2026",
+              "url": "https://www.rotowire.com/football/headlines/case-keenum-injury-serving-as-emergency-qb-again-in-week-15-654091",
+              "source": "RotoWire"
+            }
+          ]
+        },
+        {
+          "key": "40298:17654",
+          "player_id": "17654",
+          "name": "Cole Payton",
+          "position": "QB",
+          "nfl_team": "PHI",
+          "league": "CFFL Dynasty",
+          "league_id": "40298",
+          "roster_status": "ROSTER",
+          "status": "Out",
+          "group": "action",
+          "details": "Coach's Decision",
+          "expected_return": "Dec 24, 2026",
+          "source": "MyFantasyLeague injury feed",
+          "source_timestamp": "1797742024",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17654",
+          "lineup_role": "bench",
+          "status_change": {
+            "kind": "new"
+          },
+          "news": [
+            {
+              "title": "Cole Payton: Emergency QB3 vs. Seattle",
+              "published": "December 19, 2026",
+              "url": "https://www.rotowire.com/football/headlines/cole-payton-injury-emergency-qb3-vs-seattle-654053",
               "source": "RotoWire"
             }
           ]
@@ -52,7 +110,7 @@
           "details": "Back",
           "expected_return": "Dec 27, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797655624",
+          "source_timestamp": "1797742024",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17072",
           "lineup_role": "bench",
           "news": []
@@ -71,7 +129,7 @@
           "details": "Knee - MCL",
           "expected_return": "Feb 15, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797655624",
+          "source_timestamp": "1797742024",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16222",
           "lineup_role": "bench",
           "news": [
@@ -97,7 +155,7 @@
           "details": "Ankle",
           "expected_return": "Dec 20, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797655624",
+          "source_timestamp": "1797742024",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=13268",
           "lineup_role": "bench",
           "news": [
@@ -108,44 +166,18 @@
               "source": "RotoWire"
             }
           ]
-        },
-        {
-          "key": "40298:16169",
-          "player_id": "16169",
-          "name": "Zach Charbonnet",
-          "position": "RB",
-          "nfl_team": "SEA",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "Questionable",
-          "group": "watch",
-          "details": "Knee",
-          "expected_return": "Dec 19, 2026",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797655624",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16169",
-          "lineup_role": "starter",
-          "news": [
-            {
-              "title": "Zach Charbonnet: Expected to play Saturday, despite knee injury",
-              "published": "December 17, 2026",
-              "url": "https://www.rotowire.com/football/headlines/zach-charbonnet-injury-expected-to-play-saturday-despite-knee-injury-653775",
-              "source": "RotoWire"
-            }
-          ]
         }
       ],
       "lineup": {
-        "state": "submitted",
         "week": 15,
-        "checked_at": "2026-12-19T23:58:30.269050+00:00",
-        "starters_count": 17,
+        "state": "submitted",
+        "checked_at": "2026-12-20T05:11:33.509429+00:00",
         "warning": null,
-        "kickoff": null
+        "kickoff": null,
+        "starters_count": 17
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-19T23:58:36.141958+00:00"
+      "news_checked_at": "2026-12-20T05:11:33.509429+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
