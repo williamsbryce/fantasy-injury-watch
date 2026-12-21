@@ -3,8 +3,8 @@
   "season": 2026,
   "week": 15,
   "date": "2026-12-20",
-  "checked_at": "2026-12-20T23:58:00.724763+00:00",
-  "official_confirmed_at": "2026-12-20T23:58:00.724763+00:00",
+  "checked_at": "2026-12-21T00:28:42.871607+00:00",
+  "official_confirmed_at": "2026-12-21T00:28:42.871607+00:00",
   "source": "https://www.nfl.com/news/nfl-week-15-inactives-players-ruled-out-sunday-2026-season",
   "confirmed_teams": [
     "BAL",
@@ -200,7 +200,7 @@
       "injury_watch": false
     }
   ],
-  "pregame_news_checked_at": "2026-12-20T23:58:00.724763+00:00",
+  "pregame_news_checked_at": "2026-12-21T00:28:42.871607+00:00",
   "pending_batch": null,
   "notified_keys": [],
   "last_accepted": null
