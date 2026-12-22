@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "synced_at": "2026-12-21T10:44:42.505816+00:00",
+  "synced_at": "2026-12-22T02:42:25.188684+00:00",
   "leagues": [
     {
       "id": "40298",
@@ -9,8 +9,8 @@
       "franchise_id": "0001",
       "players_checked": 53,
       "full_roster_count": 59,
-      "feed_timestamp": "1797828423",
-      "synced_at": "2026-12-21T10:44:42.505816+00:00",
+      "feed_timestamp": "1797901153",
+      "synced_at": "2026-12-22T02:42:25.188684+00:00",
       "alerts": [
         {
           "key": "40298:17541",
@@ -26,7 +26,7 @@
           "details": "Knee",
           "expected_return": "Dec 27, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797828423",
+          "source_timestamp": "1797901153",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17541",
           "lineup_role": "bench",
           "news": [
@@ -52,7 +52,7 @@
           "details": "Coach's Decision",
           "expected_return": "Dec 25, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797828423",
+          "source_timestamp": "1797901153",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=10948",
           "lineup_role": "bench",
           "news": [
@@ -78,17 +78,10 @@
           "details": "Coach's Decision",
           "expected_return": "Dec 24, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797828423",
+          "source_timestamp": "1797901153",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17654",
           "lineup_role": "bench",
-          "news": [
-            {
-              "title": "Cole Payton: Emergency QB3 vs. Seattle",
-              "published": "December 19, 2026",
-              "url": "https://www.rotowire.com/football/headlines/cole-payton-injury-emergency-qb3-vs-seattle-654053",
-              "source": "RotoWire"
-            }
-          ]
+          "news": []
         },
         {
           "key": "40298:17072",
@@ -104,7 +97,7 @@
           "details": "Back",
           "expected_return": "Dec 27, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797828423",
+          "source_timestamp": "1797901153",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17072",
           "lineup_role": "bench",
           "news": []
@@ -123,22 +116,22 @@
           "details": "Knee - MCL",
           "expected_return": "Feb 15, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797828423",
+          "source_timestamp": "1797901153",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16222",
           "lineup_role": "bench",
           "news": []
         }
       ],
       "lineup": {
-        "state": "submitted",
         "week": 15,
-        "checked_at": "2026-12-21T21:16:21.230106+00:00",
-        "starters_count": 17,
+        "state": "submitted",
+        "checked_at": "2026-12-22T02:42:25.188684+00:00",
         "warning": null,
-        "kickoff": null
+        "kickoff": null,
+        "starters_count": 17
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-21T21:16:25.101767+00:00"
+      "news_checked_at": "2026-12-22T02:42:25.188684+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
