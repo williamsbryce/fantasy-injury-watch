@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "synced_at": "2026-12-22T02:42:25.188684+00:00",
+  "synced_at": "2026-12-22T10:23:09.866493+00:00",
   "leagues": [
     {
       "id": "40298",
@@ -9,99 +9,9 @@
       "franchise_id": "0001",
       "players_checked": 53,
       "full_roster_count": 59,
-      "feed_timestamp": "1797901153",
-      "synced_at": "2026-12-22T02:42:25.188684+00:00",
+      "feed_timestamp": "1797914822",
+      "synced_at": "2026-12-22T10:23:09.866493+00:00",
       "alerts": [
-        {
-          "key": "40298:17541",
-          "player_id": "17541",
-          "name": "Barion Brown",
-          "position": "WR",
-          "nfl_team": "NOS",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "Out",
-          "group": "action",
-          "details": "Knee",
-          "expected_return": "Dec 27, 2026",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797901153",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17541",
-          "lineup_role": "bench",
-          "news": [
-            {
-              "title": "Barion Brown: Won't suit up Sunday",
-              "published": "December 18, 2026",
-              "url": "https://www.rotowire.com/football/headlines/barion-brown-injury-wont-suit-up-sunday-653946",
-              "source": "RotoWire"
-            }
-          ]
-        },
-        {
-          "key": "40298:10948",
-          "player_id": "10948",
-          "name": "Case Keenum",
-          "position": "QB",
-          "nfl_team": "CHI",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "Out",
-          "group": "action",
-          "details": "Coach's Decision",
-          "expected_return": "Dec 25, 2026",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797901153",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=10948",
-          "lineup_role": "bench",
-          "news": [
-            {
-              "title": "Case Keenum: Serving as emergency QB again in Week 15",
-              "published": "December 19, 2026",
-              "url": "https://www.rotowire.com/football/headlines/case-keenum-injury-serving-as-emergency-qb-again-in-week-15-654091",
-              "source": "RotoWire"
-            }
-          ]
-        },
-        {
-          "key": "40298:17654",
-          "player_id": "17654",
-          "name": "Cole Payton",
-          "position": "QB",
-          "nfl_team": "PHI",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "Out",
-          "group": "action",
-          "details": "Coach's Decision",
-          "expected_return": "Dec 24, 2026",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797901153",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17654",
-          "lineup_role": "bench",
-          "news": []
-        },
-        {
-          "key": "40298:17072",
-          "player_id": "17072",
-          "name": "Tre Harris",
-          "position": "WR",
-          "nfl_team": "LAC",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "Out",
-          "group": "action",
-          "details": "Back",
-          "expected_return": "Dec 27, 2026",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797901153",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17072",
-          "lineup_role": "bench",
-          "news": []
-        },
         {
           "key": "40298:16222",
           "player_id": "16222",
@@ -116,22 +26,249 @@
           "details": "Knee - MCL",
           "expected_return": "Feb 15, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797901153",
+          "source_timestamp": "1797914822",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16222",
           "lineup_role": "bench",
           "news": []
+        },
+        {
+          "key": "40298:15287",
+          "player_id": "15287",
+          "name": "Amon-Ra St. Brown",
+          "position": "WR",
+          "nfl_team": "DET",
+          "league": "CFFL Dynasty",
+          "league_id": "40298",
+          "roster_status": "ROSTER",
+          "status": "Questionable",
+          "group": "watch",
+          "details": "Ribs",
+          "expected_return": "Dec 28, 2026",
+          "source": "MyFantasyLeague injury feed",
+          "source_timestamp": "1797914822",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=15287",
+          "lineup_role": "starter",
+          "status_change": {
+            "kind": "new"
+          },
+          "news": [
+            {
+              "title": "Amon-Ra St. Brown: Has a chance to play next Monday",
+              "published": "December 21, 2026",
+              "url": "https://www.rotowire.com/football/headlines/amon-ra-st-brown-injury-has-a-chance-to-play-next-monday-654527",
+              "source": "RotoWire"
+            }
+          ]
+        },
+        {
+          "key": "40298:17541",
+          "player_id": "17541",
+          "name": "Barion Brown",
+          "position": "WR",
+          "nfl_team": "NOS",
+          "league": "CFFL Dynasty",
+          "league_id": "40298",
+          "roster_status": "ROSTER",
+          "status": "Doubtful",
+          "group": "watch",
+          "details": "Knee",
+          "expected_return": "Dec 27, 2026",
+          "source": "MyFantasyLeague injury feed",
+          "source_timestamp": "1797914822",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17541",
+          "lineup_role": "bench",
+          "status_change": {
+            "kind": "changed",
+            "previous": "Out"
+          },
+          "news": [
+            {
+              "title": "Barion Brown: Won't suit up Sunday",
+              "published": "December 18, 2026",
+              "url": "https://www.rotowire.com/football/headlines/barion-brown-injury-wont-suit-up-sunday-653946",
+              "source": "RotoWire"
+            }
+          ]
+        },
+        {
+          "key": "40298:17123",
+          "player_id": "17123",
+          "name": "Jihaad Campbell",
+          "position": "LB",
+          "nfl_team": "PHI",
+          "league": "CFFL Dynasty",
+          "league_id": "40298",
+          "roster_status": "ROSTER",
+          "status": "Questionable",
+          "group": "watch",
+          "details": "Hip",
+          "expected_return": "Dec 24, 2026",
+          "source": "MyFantasyLeague injury feed",
+          "source_timestamp": "1797914822",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17123",
+          "lineup_role": "bench",
+          "status_change": {
+            "kind": "new"
+          },
+          "news": [
+            {
+              "title": "Jihaad Campbell: Nursing hip issue",
+              "published": "December 21, 2026",
+              "url": "https://www.rotowire.com/football/headlines/jihaad-campbell-injury-nursing-hip-issue-654562",
+              "source": "RotoWire"
+            }
+          ]
+        },
+        {
+          "key": "40298:16585",
+          "player_id": "16585",
+          "name": "Joe Milton",
+          "position": "QB",
+          "nfl_team": "PHI",
+          "league": "CFFL Dynasty",
+          "league_id": "40298",
+          "roster_status": "ROSTER",
+          "status": "Doubtful",
+          "group": "watch",
+          "details": "Ankle",
+          "expected_return": "Dec 24, 2026",
+          "source": "MyFantasyLeague injury feed",
+          "source_timestamp": "1797914822",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16585",
+          "lineup_role": "bench",
+          "status_change": {
+            "kind": "new"
+          },
+          "news": [
+            {
+              "title": "Joe Milton: Seen on scooter",
+              "published": "December 21, 2026",
+              "url": "https://www.rotowire.com/football/headlines/joe-milton-injury-seen-on-scooter-654529",
+              "source": "RotoWire"
+            }
+          ]
+        },
+        {
+          "key": "40298:16245",
+          "player_id": "16245",
+          "name": "Jordan Battle",
+          "position": "S",
+          "nfl_team": "CIN",
+          "league": "CFFL Dynasty",
+          "league_id": "40298",
+          "roster_status": "ROSTER",
+          "status": "Questionable",
+          "group": "watch",
+          "details": "Neck",
+          "expected_return": "Dec 26, 2026",
+          "source": "MyFantasyLeague injury feed",
+          "source_timestamp": "1797914822",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16245",
+          "lineup_role": "starter",
+          "status_change": {
+            "kind": "new"
+          },
+          "news": [
+            {
+              "title": "Jordan Battle: Exits late with neck injury",
+              "published": "December 20, 2026",
+              "url": "https://www.rotowire.com/football/headlines/jordan-battle-injury-exits-late-with-neck-injury-654313",
+              "source": "RotoWire"
+            }
+          ]
+        },
+        {
+          "key": "40298:14073",
+          "player_id": "14073",
+          "name": "Josh Jacobs",
+          "position": "RB",
+          "nfl_team": "GBP",
+          "league": "CFFL Dynasty",
+          "league_id": "40298",
+          "roster_status": "ROSTER",
+          "status": "Questionable",
+          "group": "watch",
+          "details": "Illness",
+          "expected_return": "Dec 25, 2026",
+          "source": "MyFantasyLeague injury feed",
+          "source_timestamp": "1797914822",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14073",
+          "lineup_role": "starter",
+          "status_change": {
+            "kind": "new"
+          },
+          "news": [
+            {
+              "title": "Josh Jacobs: Totals 105 yards, TD despite battling flu",
+              "published": "December 20, 2026",
+              "url": "https://www.rotowire.com/football/headlines/josh-jacobs-injury-totals-105-yards-td-despite-battling-flu-654324",
+              "source": "RotoWire"
+            }
+          ]
+        },
+        {
+          "key": "40298:17072",
+          "player_id": "17072",
+          "name": "Tre Harris",
+          "position": "WR",
+          "nfl_team": "LAC",
+          "league": "CFFL Dynasty",
+          "league_id": "40298",
+          "roster_status": "ROSTER",
+          "status": "Questionable",
+          "group": "watch",
+          "details": "Back",
+          "expected_return": "Dec 27, 2026",
+          "source": "MyFantasyLeague injury feed",
+          "source_timestamp": "1797914822",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17072",
+          "lineup_role": "bench",
+          "status_change": {
+            "kind": "changed",
+            "previous": "Out"
+          },
+          "news": []
+        },
+        {
+          "key": "40298:16169",
+          "player_id": "16169",
+          "name": "Zach Charbonnet",
+          "position": "RB",
+          "nfl_team": "SEA",
+          "league": "CFFL Dynasty",
+          "league_id": "40298",
+          "roster_status": "ROSTER",
+          "status": "Questionable",
+          "group": "watch",
+          "details": "Concussion",
+          "expected_return": "Dec 25, 2026",
+          "source": "MyFantasyLeague injury feed",
+          "source_timestamp": "1797914822",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16169",
+          "lineup_role": "starter",
+          "status_change": {
+            "kind": "new"
+          },
+          "news": [
+            {
+              "title": "Zach Charbonnet: Suffers concussion in Week 15",
+              "published": "December 19, 2026",
+              "url": "https://www.rotowire.com/football/headlines/zach-charbonnet-injury-suffers-concussion-in-week-15-654105",
+              "source": "RotoWire"
+            }
+          ]
         }
       ],
       "lineup": {
-        "state": "submitted",
         "week": 15,
-        "checked_at": "2026-12-22T02:50:17.333320+00:00",
-        "starters_count": 17,
+        "state": "submitted",
+        "checked_at": "2026-12-22T10:23:09.866493+00:00",
         "warning": null,
-        "kickoff": null
+        "kickoff": null,
+        "starters_count": 17
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-22T02:50:24.410758+00:00"
+      "news_checked_at": "2026-12-22T10:23:09.866493+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
