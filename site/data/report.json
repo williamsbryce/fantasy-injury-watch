@@ -141,9 +141,9 @@
           },
           "news": [
             {
-              "title": "Joe Milton: Seen on scooter",
+              "title": "Joe Milton: Spotted on scooter Monday",
               "published": "December 21, 2026",
-              "url": "https://www.rotowire.com/football/headlines/joe-milton-injury-seen-on-scooter-654529",
+              "url": "https://www.rotowire.com/football/headlines/joe-milton-injury-spotted-on-scooter-monday-654529",
               "source": "RotoWire"
             }
           ]
@@ -262,13 +262,13 @@
       "lineup": {
         "state": "submitted",
         "week": 15,
-        "checked_at": "2026-12-22T10:41:49.788979+00:00",
+        "checked_at": "2026-12-22T19:35:18.310496+00:00",
         "starters_count": 17,
         "warning": null,
         "kickoff": null
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-22T19:25:09.123835+00:00"
+      "news_checked_at": "2026-12-22T19:35:22.037190+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
