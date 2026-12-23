@@ -151,7 +151,7 @@
           "source": "MyFantasyLeague injury feed",
           "source_timestamp": "1798001222",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16585",
-          "lineup_role": "starter",
+          "lineup_role": "bench",
           "news": [
             {
               "title": "Joe Milton: Set to miss rest of season",
@@ -236,13 +236,13 @@
       "lineup": {
         "state": "submitted",
         "week": 16,
-        "checked_at": "2026-12-23T10:46:35.626709+00:00",
+        "checked_at": "2026-12-23T19:15:48.775652+00:00",
         "starters_count": 17,
         "warning": null,
         "kickoff": null
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-23T19:04:42.510697+00:00"
+      "news_checked_at": "2026-12-23T19:15:51.329162+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
