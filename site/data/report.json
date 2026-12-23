@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "synced_at": "2026-12-22T10:23:09.866493+00:00",
+  "synced_at": "2026-12-23T01:27:00.297752+00:00",
   "leagues": [
     {
       "id": "40298",
@@ -9,9 +9,39 @@
       "franchise_id": "0001",
       "players_checked": 53,
       "full_roster_count": 59,
-      "feed_timestamp": "1797914822",
-      "synced_at": "2026-12-22T10:23:09.866493+00:00",
+      "feed_timestamp": "1797987663",
+      "synced_at": "2026-12-23T01:27:00.297752+00:00",
       "alerts": [
+        {
+          "key": "40298:17541",
+          "player_id": "17541",
+          "name": "Barion Brown",
+          "position": "WR",
+          "nfl_team": "NOS",
+          "league": "CFFL Dynasty",
+          "league_id": "40298",
+          "roster_status": "ROSTER",
+          "status": "Out",
+          "group": "action",
+          "details": "Knee",
+          "expected_return": "Jan 3, 2027",
+          "source": "MyFantasyLeague injury feed",
+          "source_timestamp": "1797987663",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17541",
+          "lineup_role": "bench",
+          "status_change": {
+            "kind": "changed",
+            "previous": "Doubtful"
+          },
+          "news": [
+            {
+              "title": "Barion Brown: Won't play Week 16",
+              "published": "December 22, 2026",
+              "url": "https://www.rotowire.com/football/headlines/barion-brown-injury-wont-play-week-16-654755",
+              "source": "RotoWire"
+            }
+          ]
+        },
         {
           "key": "40298:16222",
           "player_id": "16222",
@@ -26,7 +56,7 @@
           "details": "Knee - MCL",
           "expected_return": "Feb 15, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797914822",
+          "source_timestamp": "1797987663",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16222",
           "lineup_role": "bench",
           "news": []
@@ -45,12 +75,9 @@
           "details": "Ribs",
           "expected_return": "Dec 28, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797914822",
+          "source_timestamp": "1797987663",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=15287",
           "lineup_role": "starter",
-          "status_change": {
-            "kind": "new"
-          },
           "news": [
             {
               "title": "Amon-Ra St. Brown: Status murky for Week 16",
@@ -61,31 +88,30 @@
           ]
         },
         {
-          "key": "40298:17541",
-          "player_id": "17541",
-          "name": "Barion Brown",
+          "key": "40298:15789",
+          "player_id": "15789",
+          "name": "Christian Watson",
           "position": "WR",
-          "nfl_team": "NOS",
+          "nfl_team": "GBP",
           "league": "CFFL Dynasty",
           "league_id": "40298",
           "roster_status": "ROSTER",
-          "status": "Doubtful",
+          "status": "Questionable",
           "group": "watch",
-          "details": "Knee",
-          "expected_return": "Dec 27, 2026",
+          "details": "Quadriceps",
+          "expected_return": "Dec 25, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797914822",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17541",
-          "lineup_role": "bench",
+          "source_timestamp": "1797987663",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=15789",
+          "lineup_role": "starter",
           "status_change": {
-            "kind": "changed",
-            "previous": "Out"
+            "kind": "new"
           },
           "news": [
             {
-              "title": "Barion Brown: Won't suit up Sunday",
-              "published": "December 18, 2026",
-              "url": "https://www.rotowire.com/football/headlines/barion-brown-injury-wont-suit-up-sunday-653946",
+              "title": "Christian Watson: Limited to kick off Week 16 prep",
+              "published": "December 22, 2026",
+              "url": "https://www.rotowire.com/football/headlines/christian-watson-injury-limited-to-kick-off-week-16-prep-654707",
               "source": "RotoWire"
             }
           ]
@@ -104,12 +130,9 @@
           "details": "Hip",
           "expected_return": "Dec 24, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797914822",
+          "source_timestamp": "1797987663",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17123",
           "lineup_role": "bench",
-          "status_change": {
-            "kind": "new"
-          },
           "news": [
             {
               "title": "Jihaad Campbell: Nursing hip issue",
@@ -133,46 +156,14 @@
           "details": "Ankle",
           "expected_return": "Dec 24, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797914822",
+          "source_timestamp": "1797987663",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16585",
           "lineup_role": "bench",
-          "status_change": {
-            "kind": "new"
-          },
           "news": [
             {
-              "title": "Joe Milton: Spotted on scooter Monday",
-              "published": "December 21, 2026",
-              "url": "https://www.rotowire.com/football/headlines/joe-milton-injury-spotted-on-scooter-monday-654529",
-              "source": "RotoWire"
-            }
-          ]
-        },
-        {
-          "key": "40298:16245",
-          "player_id": "16245",
-          "name": "Jordan Battle",
-          "position": "S",
-          "nfl_team": "CIN",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "Questionable",
-          "group": "watch",
-          "details": "Neck",
-          "expected_return": "Dec 26, 2026",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797914822",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16245",
-          "lineup_role": "starter",
-          "status_change": {
-            "kind": "new"
-          },
-          "news": [
-            {
-              "title": "Jordan Battle: Exits late with neck injury",
-              "published": "December 20, 2026",
-              "url": "https://www.rotowire.com/football/headlines/jordan-battle-injury-exits-late-with-neck-injury-654313",
+              "title": "Joe Milton: Estimated as DNP on Tuesday",
+              "published": "December 22, 2026",
+              "url": "https://www.rotowire.com/football/headlines/joe-milton-injury-estimated-as-dnp-on-tuesday-654738",
               "source": "RotoWire"
             }
           ]
@@ -191,17 +182,14 @@
           "details": "Illness",
           "expected_return": "Dec 25, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797914822",
+          "source_timestamp": "1797987663",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14073",
           "lineup_role": "starter",
-          "status_change": {
-            "kind": "new"
-          },
           "news": [
             {
-              "title": "Josh Jacobs: Totals 105 yards, TD despite battling flu",
-              "published": "December 20, 2026",
-              "url": "https://www.rotowire.com/football/headlines/josh-jacobs-injury-totals-105-yards-td-despite-battling-flu-654324",
+              "title": "Josh Jacobs: Opens week with limited practice",
+              "published": "December 22, 2026",
+              "url": "https://www.rotowire.com/football/headlines/josh-jacobs-injury-opens-week-with-limited-practice-654710",
               "source": "RotoWire"
             }
           ]
@@ -220,13 +208,9 @@
           "details": "Back",
           "expected_return": "Dec 27, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797914822",
+          "source_timestamp": "1797987663",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17072",
           "lineup_role": "bench",
-          "status_change": {
-            "kind": "changed",
-            "previous": "Out"
-          },
           "news": []
         },
         {
@@ -243,32 +227,29 @@
           "details": "Concussion",
           "expected_return": "Dec 25, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1797914822",
+          "source_timestamp": "1797987663",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16169",
           "lineup_role": "starter",
-          "status_change": {
-            "kind": "new"
-          },
           "news": [
             {
-              "title": "Zach Charbonnet: Suffers concussion in Week 15",
-              "published": "December 19, 2026",
-              "url": "https://www.rotowire.com/football/headlines/zach-charbonnet-injury-suffers-concussion-in-week-15-654105",
+              "title": "Zach Charbonnet: Deemed DNP for Tuesday walkthrough",
+              "published": "December 22, 2026",
+              "url": "https://www.rotowire.com/football/headlines/zach-charbonnet-injury-deemed-dnp-for-tuesday-walkthrough-654763",
               "source": "RotoWire"
             }
           ]
         }
       ],
       "lineup": {
-        "state": "submitted",
         "week": 15,
-        "checked_at": "2026-12-22T19:35:18.310496+00:00",
-        "starters_count": 17,
+        "state": "submitted",
+        "checked_at": "2026-12-23T01:27:00.297752+00:00",
         "warning": null,
-        "kickoff": null
+        "kickoff": null,
+        "starters_count": 17
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-22T19:35:22.037190+00:00"
+      "news_checked_at": "2026-12-23T01:27:00.297752+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
