@@ -102,9 +102,9 @@
           "lineup_role": "starter",
           "news": [
             {
-              "title": "Christian Watson: Limited to kick off Week 16 prep",
-              "published": "December 22, 2026",
-              "url": "https://www.rotowire.com/football/headlines/christian-watson-injury-limited-to-kick-off-week-16-prep-654707",
+              "title": "Christian Watson: Set to practice Wednesday",
+              "published": "December 23, 2026",
+              "url": "https://www.rotowire.com/football/headlines/christian-watson-injury-set-to-practice-wednesday-654845",
               "source": "RotoWire"
             }
           ]
@@ -154,9 +154,9 @@
           "lineup_role": "starter",
           "news": [
             {
-              "title": "Joe Milton: Estimated as DNP on Tuesday",
-              "published": "December 22, 2026",
-              "url": "https://www.rotowire.com/football/headlines/joe-milton-injury-estimated-as-dnp-on-tuesday-654738",
+              "title": "Joe Milton: Set to miss rest of season",
+              "published": "December 23, 2026",
+              "url": "https://www.rotowire.com/football/headlines/joe-milton-injury-set-to-miss-rest-of-season-654832",
               "source": "RotoWire"
             }
           ]
@@ -242,7 +242,7 @@
         "kickoff": null
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-23T10:46:38.175733+00:00"
+      "news_checked_at": "2026-12-23T19:04:42.510697+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
