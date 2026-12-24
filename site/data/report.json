@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "synced_at": "2026-12-23T10:15:23.297197+00:00",
+  "synced_at": "2026-12-24T01:30:32.644571+00:00",
   "leagues": [
     {
       "id": "40298",
@@ -9,8 +9,8 @@
       "franchise_id": "0001",
       "players_checked": 53,
       "full_roster_count": 59,
-      "feed_timestamp": "1798001222",
-      "synced_at": "2026-12-23T10:15:23.297197+00:00",
+      "feed_timestamp": "1798074064",
+      "synced_at": "2026-12-24T01:30:32.644571+00:00",
       "alerts": [
         {
           "key": "40298:17541",
@@ -26,7 +26,7 @@
           "details": "Knee",
           "expected_return": "Jan 3, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798001222",
+          "source_timestamp": "1798074064",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17541",
           "lineup_role": "bench",
           "news": [
@@ -34,6 +34,36 @@
               "title": "Barion Brown: Won't play Week 16",
               "published": "December 22, 2026",
               "url": "https://www.rotowire.com/football/headlines/barion-brown-injury-wont-play-week-16-654755",
+              "source": "RotoWire"
+            }
+          ]
+        },
+        {
+          "key": "40298:16585",
+          "player_id": "16585",
+          "name": "Joe Milton",
+          "position": "QB",
+          "nfl_team": "PHI",
+          "league": "CFFL Dynasty",
+          "league_id": "40298",
+          "roster_status": "ROSTER",
+          "status": "IR",
+          "group": "action",
+          "details": "Ankle",
+          "expected_return": "Feb 15, 2027",
+          "source": "MyFantasyLeague injury feed",
+          "source_timestamp": "1798074064",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16585",
+          "lineup_role": "bench",
+          "status_change": {
+            "kind": "changed",
+            "previous": "Doubtful"
+          },
+          "news": [
+            {
+              "title": "Joe Milton: Sent to IR",
+              "published": "December 23, 2026",
+              "url": "https://www.rotowire.com/football/headlines/joe-milton-injury-sent-to-ir-654899",
               "source": "RotoWire"
             }
           ]
@@ -52,7 +82,7 @@
           "details": "Knee - MCL",
           "expected_return": "Feb 15, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798001222",
+          "source_timestamp": "1798074064",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16222",
           "lineup_role": "bench",
           "news": []
@@ -71,7 +101,7 @@
           "details": "Ribs",
           "expected_return": "Dec 28, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798001222",
+          "source_timestamp": "1798074064",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=15287",
           "lineup_role": "starter",
           "news": [
@@ -97,66 +127,14 @@
           "details": "Quadriceps",
           "expected_return": "Dec 25, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798001222",
+          "source_timestamp": "1798074064",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=15789",
           "lineup_role": "starter",
           "news": [
             {
-              "title": "Christian Watson: Set to practice Wednesday",
+              "title": "Christian Watson: Stays limited Wednesday",
               "published": "December 23, 2026",
-              "url": "https://www.rotowire.com/football/headlines/christian-watson-injury-set-to-practice-wednesday-654845",
-              "source": "RotoWire"
-            }
-          ]
-        },
-        {
-          "key": "40298:17123",
-          "player_id": "17123",
-          "name": "Jihaad Campbell",
-          "position": "LB",
-          "nfl_team": "PHI",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "Questionable",
-          "group": "watch",
-          "details": "Hip",
-          "expected_return": "Dec 24, 2026",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798001222",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17123",
-          "lineup_role": "bench",
-          "news": [
-            {
-              "title": "Jihaad Campbell: Nursing hip issue",
-              "published": "December 21, 2026",
-              "url": "https://www.rotowire.com/football/headlines/jihaad-campbell-injury-nursing-hip-issue-654562",
-              "source": "RotoWire"
-            }
-          ]
-        },
-        {
-          "key": "40298:16585",
-          "player_id": "16585",
-          "name": "Joe Milton",
-          "position": "QB",
-          "nfl_team": "PHI",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "Doubtful",
-          "group": "watch",
-          "details": "Ankle",
-          "expected_return": "Dec 24, 2026",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798001222",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16585",
-          "lineup_role": "bench",
-          "news": [
-            {
-              "title": "Joe Milton: Set to miss rest of season",
-              "published": "December 23, 2026",
-              "url": "https://www.rotowire.com/football/headlines/joe-milton-injury-set-to-miss-rest-of-season-654832",
+              "url": "https://www.rotowire.com/football/headlines/christian-watson-injury-stays-limited-wednesday-654876",
               "source": "RotoWire"
             }
           ]
@@ -175,14 +153,14 @@
           "details": "Illness",
           "expected_return": "Dec 25, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798001222",
+          "source_timestamp": "1798074064",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14073",
           "lineup_role": "starter",
           "news": [
             {
-              "title": "Josh Jacobs: Opens week with limited practice",
-              "published": "December 22, 2026",
-              "url": "https://www.rotowire.com/football/headlines/josh-jacobs-injury-opens-week-with-limited-practice-654710",
+              "title": "Josh Jacobs: Limited again Wednesday",
+              "published": "December 23, 2026",
+              "url": "https://www.rotowire.com/football/headlines/josh-jacobs-injury-limited-again-wednesday-654880",
               "source": "RotoWire"
             }
           ]
@@ -201,7 +179,7 @@
           "details": "Back",
           "expected_return": "Dec 27, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798001222",
+          "source_timestamp": "1798074064",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17072",
           "lineup_role": "bench",
           "news": []
@@ -220,29 +198,29 @@
           "details": "Concussion",
           "expected_return": "Dec 25, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798001222",
+          "source_timestamp": "1798074064",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16169",
           "lineup_role": "bench",
           "news": [
             {
-              "title": "Zach Charbonnet: Deemed DNP for Tuesday walkthrough",
-              "published": "December 22, 2026",
-              "url": "https://www.rotowire.com/football/headlines/zach-charbonnet-injury-deemed-dnp-for-tuesday-walkthrough-654763",
+              "title": "Zach Charbonnet: No practice Wednesday",
+              "published": "December 23, 2026",
+              "url": "https://www.rotowire.com/football/headlines/zach-charbonnet-injury-no-practice-wednesday-654911",
               "source": "RotoWire"
             }
           ]
         }
       ],
       "lineup": {
-        "state": "submitted",
         "week": 16,
-        "checked_at": "2026-12-23T19:15:48.775652+00:00",
-        "starters_count": 17,
+        "state": "submitted",
+        "checked_at": "2026-12-24T01:30:32.644571+00:00",
         "warning": null,
-        "kickoff": null
+        "kickoff": null,
+        "starters_count": 17
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-23T19:15:51.329162+00:00"
+      "news_checked_at": "2026-12-24T01:30:32.644571+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
