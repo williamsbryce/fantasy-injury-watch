@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "synced_at": "2026-12-24T01:30:32.644571+00:00",
+  "synced_at": "2026-12-24T10:31:56.839072+00:00",
   "leagues": [
     {
       "id": "40298",
@@ -9,8 +9,8 @@
       "franchise_id": "0001",
       "players_checked": 53,
       "full_roster_count": 59,
-      "feed_timestamp": "1798074064",
-      "synced_at": "2026-12-24T01:30:32.644571+00:00",
+      "feed_timestamp": "1798087623",
+      "synced_at": "2026-12-24T10:31:56.839072+00:00",
       "alerts": [
         {
           "key": "40298:17541",
@@ -26,7 +26,7 @@
           "details": "Knee",
           "expected_return": "Jan 3, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798074064",
+          "source_timestamp": "1798087623",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17541",
           "lineup_role": "bench",
           "news": [
@@ -52,13 +52,9 @@
           "details": "Ankle",
           "expected_return": "Feb 15, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798074064",
+          "source_timestamp": "1798087623",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16585",
           "lineup_role": "bench",
-          "status_change": {
-            "kind": "changed",
-            "previous": "Doubtful"
-          },
           "news": [
             {
               "title": "Joe Milton: Sent to IR",
@@ -82,7 +78,7 @@
           "details": "Knee - MCL",
           "expected_return": "Feb 15, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798074064",
+          "source_timestamp": "1798087623",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16222",
           "lineup_role": "bench",
           "news": []
@@ -101,7 +97,7 @@
           "details": "Ribs",
           "expected_return": "Dec 28, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798074064",
+          "source_timestamp": "1798087623",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=15287",
           "lineup_role": "starter",
           "news": [
@@ -127,7 +123,7 @@
           "details": "Quadriceps",
           "expected_return": "Dec 25, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798074064",
+          "source_timestamp": "1798087623",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=15789",
           "lineup_role": "starter",
           "news": [
@@ -153,7 +149,7 @@
           "details": "Illness",
           "expected_return": "Dec 25, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798074064",
+          "source_timestamp": "1798087623",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14073",
           "lineup_role": "starter",
           "news": [
@@ -179,7 +175,7 @@
           "details": "Back",
           "expected_return": "Dec 27, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798074064",
+          "source_timestamp": "1798087623",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17072",
           "lineup_role": "bench",
           "news": []
@@ -198,7 +194,7 @@
           "details": "Concussion",
           "expected_return": "Dec 25, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798074064",
+          "source_timestamp": "1798087623",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16169",
           "lineup_role": "bench",
           "news": [
@@ -212,15 +208,15 @@
         }
       ],
       "lineup": {
-        "state": "submitted",
         "week": 16,
-        "checked_at": "2026-12-24T01:47:04.419973+00:00",
-        "starters_count": 17,
+        "state": "submitted",
+        "checked_at": "2026-12-24T10:31:56.839072+00:00",
         "warning": null,
-        "kickoff": null
+        "kickoff": null,
+        "starters_count": 17
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-24T01:47:06.566000+00:00"
+      "news_checked_at": "2026-12-24T10:31:56.839072+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
