@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "synced_at": "2026-12-24T18:50:57.217687+00:00",
+  "synced_at": "2026-12-25T02:47:00.390955+00:00",
   "leagues": [
     {
       "id": "40298",
@@ -9,8 +9,8 @@
       "franchise_id": "0001",
       "players_checked": 53,
       "full_roster_count": 59,
-      "feed_timestamp": "1798131665",
-      "synced_at": "2026-12-24T18:50:57.217687+00:00",
+      "feed_timestamp": "1798160362",
+      "synced_at": "2026-12-25T02:47:00.390955+00:00",
       "alerts": [
         {
           "key": "40298:17541",
@@ -26,7 +26,7 @@
           "details": "Knee",
           "expected_return": "Jan 3, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798131665",
+          "source_timestamp": "1798160362",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17541",
           "lineup_role": "bench",
           "news": [
@@ -52,7 +52,7 @@
           "details": "Ankle",
           "expected_return": "Feb 15, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798131665",
+          "source_timestamp": "1798160362",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16585",
           "lineup_role": "bench",
           "news": [
@@ -78,10 +78,69 @@
           "details": "Knee - MCL",
           "expected_return": "Feb 15, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798131665",
+          "source_timestamp": "1798160362",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16222",
           "lineup_role": "bench",
           "news": []
+        },
+        {
+          "key": "40298:16169",
+          "player_id": "16169",
+          "name": "Zach Charbonnet",
+          "position": "RB",
+          "nfl_team": "SEA",
+          "league": "CFFL Dynasty",
+          "league_id": "40298",
+          "roster_status": "ROSTER",
+          "status": "Out",
+          "group": "action",
+          "details": "Concussion",
+          "expected_return": "Jan 3, 2027",
+          "source": "MyFantasyLeague injury feed",
+          "source_timestamp": "1798160362",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16169",
+          "lineup_role": "bench",
+          "status_change": {
+            "kind": "changed",
+            "previous": "Questionable"
+          },
+          "news": [
+            {
+              "title": "Zach Charbonnet: Ruled out for Week 16",
+              "published": "December 24, 2026",
+              "url": "https://www.rotowire.com/football/headlines/zach-charbonnet-injury-ruled-out-for-week-16-655038",
+              "source": "RotoWire"
+            }
+          ]
+        },
+        {
+          "key": "40298:13268",
+          "player_id": "13268",
+          "name": "Alex Anzalone",
+          "position": "LB",
+          "nfl_team": "TBB",
+          "league": "CFFL Dynasty",
+          "league_id": "40298",
+          "roster_status": "ROSTER",
+          "status": "Questionable",
+          "group": "watch",
+          "details": "Ankle",
+          "expected_return": "Dec 27, 2026",
+          "source": "MyFantasyLeague injury feed",
+          "source_timestamp": "1798160362",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=13268",
+          "lineup_role": "bench",
+          "status_change": {
+            "kind": "new"
+          },
+          "news": [
+            {
+              "title": "Alex Anzalone: Still working through ankle issue",
+              "published": "December 24, 2026",
+              "url": "https://www.rotowire.com/football/headlines/alex-anzalone-injury-still-working-through-ankle-issue-655022",
+              "source": "RotoWire"
+            }
+          ]
         },
         {
           "key": "40298:15287",
@@ -97,7 +156,7 @@
           "details": "Ribs",
           "expected_return": "Dec 28, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798131665",
+          "source_timestamp": "1798160362",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=15287",
           "lineup_role": "starter",
           "news": [
@@ -105,58 +164,6 @@
               "title": "Amon-Ra St. Brown: 'Pain tolerance' to determine Week 16 status",
               "published": "December 24, 2026",
               "url": "https://www.rotowire.com/football/headlines/amon-ra-st-brown-injury-pain-tolerance-to-determine-week-16-status-655056",
-              "source": "RotoWire"
-            }
-          ]
-        },
-        {
-          "key": "40298:15789",
-          "player_id": "15789",
-          "name": "Christian Watson",
-          "position": "WR",
-          "nfl_team": "GBP",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "Questionable",
-          "group": "watch",
-          "details": "Quadriceps",
-          "expected_return": "Dec 25, 2026",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798131665",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=15789",
-          "lineup_role": "starter",
-          "news": [
-            {
-              "title": "Christian Watson: Stays limited Wednesday",
-              "published": "December 23, 2026",
-              "url": "https://www.rotowire.com/football/headlines/christian-watson-injury-stays-limited-wednesday-654876",
-              "source": "RotoWire"
-            }
-          ]
-        },
-        {
-          "key": "40298:14073",
-          "player_id": "14073",
-          "name": "Josh Jacobs",
-          "position": "RB",
-          "nfl_team": "GBP",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "Questionable",
-          "group": "watch",
-          "details": "Illness",
-          "expected_return": "Dec 25, 2026",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798131665",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14073",
-          "lineup_role": "starter",
-          "news": [
-            {
-              "title": "Josh Jacobs: Limited again Wednesday",
-              "published": "December 23, 2026",
-              "url": "https://www.rotowire.com/football/headlines/josh-jacobs-injury-limited-again-wednesday-654880",
               "source": "RotoWire"
             }
           ]
@@ -175,48 +182,22 @@
           "details": "Back",
           "expected_return": "Dec 27, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798131665",
+          "source_timestamp": "1798160362",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17072",
           "lineup_role": "bench",
           "news": []
-        },
-        {
-          "key": "40298:16169",
-          "player_id": "16169",
-          "name": "Zach Charbonnet",
-          "position": "RB",
-          "nfl_team": "SEA",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "Questionable",
-          "group": "watch",
-          "details": "Concussion",
-          "expected_return": "Dec 25, 2026",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798131665",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16169",
-          "lineup_role": "bench",
-          "news": [
-            {
-              "title": "Zach Charbonnet: Ruled out for Week 16",
-              "published": "December 24, 2026",
-              "url": "https://www.rotowire.com/football/headlines/zach-charbonnet-injury-ruled-out-for-week-16-655038",
-              "source": "RotoWire"
-            }
-          ]
         }
       ],
       "lineup": {
-        "state": "submitted",
         "week": 16,
-        "checked_at": "2026-12-25T01:41:53.733904+00:00",
-        "starters_count": 17,
+        "state": "submitted",
+        "checked_at": "2026-12-25T02:47:00.390955+00:00",
         "warning": null,
-        "kickoff": null
+        "kickoff": null,
+        "starters_count": 17
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-25T01:41:55.980363+00:00"
+      "news_checked_at": "2026-12-25T02:47:00.390955+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
