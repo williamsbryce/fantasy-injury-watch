@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "synced_at": "2026-12-25T02:55:43.459093+00:00",
+  "synced_at": "2026-12-25T18:46:01.874264+00:00",
   "leagues": [
     {
       "id": "40298",
@@ -9,8 +9,8 @@
       "franchise_id": "0001",
       "players_checked": 53,
       "full_roster_count": 59,
-      "feed_timestamp": "1798160362",
-      "synced_at": "2026-12-25T02:55:43.459093+00:00",
+      "feed_timestamp": "1798220665",
+      "synced_at": "2026-12-25T18:46:01.874264+00:00",
       "alerts": [
         {
           "key": "40298:17541",
@@ -26,7 +26,7 @@
           "details": "Knee",
           "expected_return": "Jan 3, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798160362",
+          "source_timestamp": "1798220665",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17541",
           "lineup_role": "bench",
           "news": [
@@ -34,6 +34,35 @@
               "title": "Barion Brown: Won't play Week 16",
               "published": "December 22, 2026",
               "url": "https://www.rotowire.com/football/headlines/barion-brown-injury-wont-play-week-16-654755",
+              "source": "RotoWire"
+            }
+          ]
+        },
+        {
+          "key": "40298:10948",
+          "player_id": "10948",
+          "name": "Case Keenum",
+          "position": "QB",
+          "nfl_team": "CHI",
+          "league": "CFFL Dynasty",
+          "league_id": "40298",
+          "roster_status": "ROSTER",
+          "status": "Out",
+          "group": "action",
+          "details": "Coach's Decision",
+          "expected_return": "Jan 3, 2027",
+          "source": "MyFantasyLeague injury feed",
+          "source_timestamp": "1798220665",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=10948",
+          "lineup_role": "bench",
+          "status_change": {
+            "kind": "new"
+          },
+          "news": [
+            {
+              "title": "Case Keenum: Emergency QB3 vs. Green Bay",
+              "published": "December 25, 2026",
+              "url": "https://www.rotowire.com/football/headlines/case-keenum-injury-emergency-qb3-vs-green-bay-655116",
               "source": "RotoWire"
             }
           ]
@@ -52,17 +81,10 @@
           "details": "Ankle",
           "expected_return": "Feb 15, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798160362",
+          "source_timestamp": "1798220665",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16585",
           "lineup_role": "bench",
-          "news": [
-            {
-              "title": "Joe Milton: Sent to IR",
-              "published": "December 23, 2026",
-              "url": "https://www.rotowire.com/football/headlines/joe-milton-injury-sent-to-ir-654899",
-              "source": "RotoWire"
-            }
-          ]
+          "news": []
         },
         {
           "key": "40298:16222",
@@ -78,7 +100,7 @@
           "details": "Knee - MCL",
           "expected_return": "Feb 15, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798160362",
+          "source_timestamp": "1798220665",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16222",
           "lineup_role": "bench",
           "news": []
@@ -97,7 +119,7 @@
           "details": "Concussion",
           "expected_return": "Jan 3, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798160362",
+          "source_timestamp": "1798220665",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16169",
           "lineup_role": "bench",
           "news": [
@@ -123,7 +145,7 @@
           "details": "Ankle",
           "expected_return": "Dec 27, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798160362",
+          "source_timestamp": "1798220665",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=13268",
           "lineup_role": "bench",
           "news": [
@@ -149,7 +171,7 @@
           "details": "Ribs",
           "expected_return": "Dec 28, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798160362",
+          "source_timestamp": "1798220665",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=15287",
           "lineup_role": "starter",
           "news": [
@@ -175,22 +197,22 @@
           "details": "Back",
           "expected_return": "Dec 27, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798160362",
+          "source_timestamp": "1798220665",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17072",
           "lineup_role": "bench",
           "news": []
         }
       ],
       "lineup": {
-        "state": "submitted",
         "week": 16,
-        "checked_at": "2026-12-25T10:59:45.868913+00:00",
-        "starters_count": 17,
+        "state": "submitted",
+        "checked_at": "2026-12-25T18:46:01.874264+00:00",
         "warning": null,
-        "kickoff": null
+        "kickoff": null,
+        "starters_count": 17
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-25T10:59:48.413540+00:00"
+      "news_checked_at": "2026-12-25T18:46:01.874264+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
