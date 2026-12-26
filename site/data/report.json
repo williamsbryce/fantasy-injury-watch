@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "synced_at": "2026-12-26T10:10:31.872512+00:00",
+  "synced_at": "2026-12-26T17:43:10.568346+00:00",
   "leagues": [
     {
       "id": "40298",
@@ -9,8 +9,8 @@
       "franchise_id": "0001",
       "players_checked": 53,
       "full_roster_count": 59,
-      "feed_timestamp": "1798260422",
-      "synced_at": "2026-12-26T10:10:31.872512+00:00",
+      "feed_timestamp": "1798304464",
+      "synced_at": "2026-12-26T17:43:10.568346+00:00",
       "alerts": [
         {
           "key": "40298:17541",
@@ -26,7 +26,7 @@
           "details": "Knee",
           "expected_return": "Jan 3, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798260422",
+          "source_timestamp": "1798304464",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17541",
           "lineup_role": "bench",
           "news": [
@@ -52,7 +52,7 @@
           "details": "Coach's Decision",
           "expected_return": "Jan 3, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798260422",
+          "source_timestamp": "1798304464",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=10948",
           "lineup_role": "bench",
           "news": [
@@ -78,7 +78,7 @@
           "details": "Ankle",
           "expected_return": "Feb 15, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798260422",
+          "source_timestamp": "1798304464",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16585",
           "lineup_role": "bench",
           "news": []
@@ -97,13 +97,9 @@
           "details": "Back",
           "expected_return": "Jan 2, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798260422",
+          "source_timestamp": "1798304464",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17072",
           "lineup_role": "bench",
-          "status_change": {
-            "kind": "changed",
-            "previous": "Questionable"
-          },
           "news": []
         },
         {
@@ -120,7 +116,7 @@
           "details": "Knee - MCL",
           "expected_return": "Feb 15, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798260422",
+          "source_timestamp": "1798304464",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16222",
           "lineup_role": "bench",
           "news": []
@@ -139,7 +135,7 @@
           "details": "Concussion",
           "expected_return": "Jan 3, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798260422",
+          "source_timestamp": "1798304464",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16169",
           "lineup_role": "bench",
           "news": [
@@ -165,7 +161,7 @@
           "details": "Ankle",
           "expected_return": "Dec 27, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798260422",
+          "source_timestamp": "1798304464",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=13268",
           "lineup_role": "bench",
           "news": [
@@ -191,29 +187,29 @@
           "details": "Ribs",
           "expected_return": "Dec 28, 2026",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798260422",
+          "source_timestamp": "1798304464",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=15287",
           "lineup_role": "starter",
           "news": [
             {
-              "title": "Amon-Ra St. Brown: Limited listing Friday",
-              "published": "December 25, 2026",
-              "url": "https://www.rotowire.com/football/headlines/amon-ra-st-brown-injury-limited-listing-friday-655172",
+              "title": "Amon-Ra St. Brown: Participating in Saturday's walkthrough",
+              "published": "December 26, 2026",
+              "url": "https://www.rotowire.com/football/headlines/amon-ra-st-brown-injury-participating-in-saturdays-walkthrough-655299",
               "source": "RotoWire"
             }
           ]
         }
       ],
       "lineup": {
-        "state": "submitted",
         "week": 16,
-        "checked_at": "2026-12-26T10:31:38.275957+00:00",
-        "starters_count": 17,
+        "state": "submitted",
+        "checked_at": "2026-12-26T17:43:10.568346+00:00",
         "warning": null,
-        "kickoff": null
+        "kickoff": null,
+        "starters_count": 17
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-26T10:31:42.740670+00:00"
+      "news_checked_at": "2026-12-26T17:43:10.568346+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
