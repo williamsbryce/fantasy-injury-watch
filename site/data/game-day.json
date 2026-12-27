@@ -3,10 +3,22 @@
   "season": 2026,
   "week": 16,
   "date": "2026-12-27",
-  "checked_at": "2026-12-27T13:53:25.265342+00:00",
-  "official_confirmed_at": null,
+  "checked_at": "2026-12-27T18:25:37.517451+00:00",
+  "official_confirmed_at": "2026-12-27T18:25:37.517451+00:00",
   "source": "https://www.nfl.com/news/nfl-week-16-inactives-players-ruled-out-sunday-2026-season",
-  "confirmed_teams": [],
+  "confirmed_teams": [
+    "ARI",
+    "ATL",
+    "BAL",
+    "CAR",
+    "CLE",
+    "LAC",
+    "MIA",
+    "NE",
+    "NO",
+    "PIT",
+    "TB"
+  ],
   "players": [
     {
       "player_id": "16166",
@@ -14,7 +26,7 @@
       "position": "RB",
       "nfl_team": "TB",
       "lineup_role": "starter",
-      "state": "pending",
+      "state": "eligible",
       "kickoff": "2026-12-27T18:00:00+00:00",
       "injury_watch": false
     },
@@ -34,7 +46,7 @@
       "position": "WR",
       "nfl_team": "LAC",
       "lineup_role": "bench",
-      "state": "pending",
+      "state": "inactive",
       "kickoff": "2026-12-27T18:00:00+00:00",
       "injury_watch": true
     },
@@ -44,7 +56,7 @@
       "position": "LB",
       "nfl_team": "TB",
       "lineup_role": "bench",
-      "state": "pending",
+      "state": "eligible",
       "kickoff": "2026-12-27T18:00:00+00:00",
       "injury_watch": true
     },
@@ -64,7 +76,7 @@
       "position": "WR",
       "nfl_team": "NO",
       "lineup_role": "bench",
-      "state": "pending",
+      "state": "inactive",
       "kickoff": "2026-12-27T18:00:00+00:00",
       "injury_watch": true
     },
@@ -84,12 +96,12 @@
       "position": "CB",
       "nfl_team": "CAR",
       "lineup_role": "starter",
-      "state": "pending",
+      "state": "eligible",
       "kickoff": "2026-12-27T18:00:00+00:00",
       "injury_watch": false
     }
   ],
-  "pregame_news_checked_at": "2026-12-27T13:53:25.265342+00:00",
+  "pregame_news_checked_at": "2026-12-27T18:25:37.517451+00:00",
   "pending_batch": null,
   "notified_keys": [],
   "last_accepted": null
