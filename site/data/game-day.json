@@ -3,7 +3,7 @@
   "season": 2026,
   "week": 16,
   "date": "2026-12-27",
-  "checked_at": "2026-12-27T06:24:39.020887+00:00",
+  "checked_at": "2026-12-27T13:30:15.742268+00:00",
   "official_confirmed_at": null,
   "source": "https://www.nfl.com/news/nfl-week-16-inactives-players-ruled-out-sunday-2026-season",
   "confirmed_teams": [],
@@ -89,7 +89,7 @@
       "injury_watch": false
     }
   ],
-  "pregame_news_checked_at": "2026-12-27T06:24:39.020887+00:00",
+  "pregame_news_checked_at": "2026-12-27T13:30:15.742268+00:00",
   "pending_batch": null,
   "notified_keys": [],
   "last_accepted": null
