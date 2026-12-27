@@ -1,44 +1,13 @@
 {
   "schema": 1,
   "season": 2026,
-  "week": 15,
-  "date": "2026-12-20",
-  "checked_at": "2026-12-21T04:56:52.159874+00:00",
-  "official_confirmed_at": "2026-12-21T04:56:52.159874+00:00",
-  "source": "https://www.nfl.com/news/nfl-week-15-inactives-players-ruled-out-sunday-2026-season",
-  "confirmed_teams": [
-    "BAL",
-    "CAR",
-    "CIN",
-    "CLE",
-    "GB",
-    "HOU",
-    "JAX",
-    "MIA",
-    "NYG",
-    "PIT"
-  ],
+  "week": 16,
+  "date": "2026-12-27",
+  "checked_at": "2026-12-27T06:24:39.020887+00:00",
+  "official_confirmed_at": null,
+  "source": "https://www.nfl.com/news/nfl-week-16-inactives-players-ruled-out-sunday-2026-season",
+  "confirmed_teams": [],
   "players": [
-    {
-      "player_id": "14782",
-      "name": "Jordan Love",
-      "position": "QB",
-      "nfl_team": "GB",
-      "lineup_role": "starter",
-      "state": "eligible",
-      "kickoff": "2026-12-20T18:00:00+00:00",
-      "injury_watch": false
-    },
-    {
-      "player_id": "15889",
-      "name": "Chigoziem Okonkwo",
-      "position": "TE",
-      "nfl_team": "WSH",
-      "lineup_role": "starter",
-      "state": "pending",
-      "kickoff": "2026-12-20T18:00:00+00:00",
-      "injury_watch": false
-    },
     {
       "player_id": "16166",
       "name": "Sean Tucker",
@@ -46,88 +15,38 @@
       "nfl_team": "TB",
       "lineup_role": "starter",
       "state": "pending",
-      "kickoff": "2026-12-20T18:00:00+00:00",
+      "kickoff": "2026-12-27T18:00:00+00:00",
       "injury_watch": false
     },
     {
-      "player_id": "14910",
-      "name": "Brandon Jones",
-      "position": "S",
-      "nfl_team": "DEN",
-      "lineup_role": "starter",
-      "state": "pending",
-      "kickoff": "2026-12-20T21:25:00+00:00",
-      "injury_watch": false
-    },
-    {
-      "player_id": "16650",
-      "name": "Dallas Turner",
-      "position": "DE",
-      "nfl_team": "MIN",
-      "lineup_role": "starter",
-      "state": "pending",
-      "kickoff": "2026-12-21T01:20:00+00:00",
-      "injury_watch": false
-    },
-    {
-      "player_id": "15287",
-      "name": "Amon-Ra St. Brown",
-      "position": "WR",
-      "nfl_team": "DET",
-      "lineup_role": "starter",
-      "state": "pending",
-      "kickoff": "2026-12-21T01:20:00+00:00",
-      "injury_watch": false
-    },
-    {
-      "player_id": "12860",
-      "name": "Ka'imi Fairbairn",
-      "position": "PK",
-      "nfl_team": "HOU",
-      "lineup_role": "starter",
-      "state": "eligible",
-      "kickoff": "2026-12-20T18:00:00+00:00",
-      "injury_watch": false
-    },
-    {
-      "player_id": "16245",
-      "name": "Jordan Battle",
-      "position": "S",
-      "nfl_team": "CIN",
-      "lineup_role": "starter",
-      "state": "eligible",
-      "kickoff": "2026-12-20T18:00:00+00:00",
-      "injury_watch": false
-    },
-    {
-      "player_id": "15281",
-      "name": "Ja'Marr Chase",
-      "position": "WR",
-      "nfl_team": "CIN",
-      "lineup_role": "starter",
-      "state": "eligible",
-      "kickoff": "2026-12-20T18:00:00+00:00",
-      "injury_watch": false
-    },
-    {
-      "player_id": "14251",
-      "name": "Blake Cashman",
+      "player_id": "14235",
+      "name": "Drue Tranquill",
       "position": "LB",
-      "nfl_team": "MIN",
+      "nfl_team": "KC",
       "lineup_role": "starter",
       "state": "pending",
-      "kickoff": "2026-12-21T01:20:00+00:00",
+      "kickoff": "2026-12-27T21:25:00+00:00",
       "injury_watch": false
     },
     {
-      "player_id": "15789",
-      "name": "Christian Watson",
+      "player_id": "17072",
+      "name": "Tre Harris",
       "position": "WR",
-      "nfl_team": "GB",
-      "lineup_role": "starter",
-      "state": "eligible",
-      "kickoff": "2026-12-20T18:00:00+00:00",
-      "injury_watch": false
+      "nfl_team": "LAC",
+      "lineup_role": "bench",
+      "state": "pending",
+      "kickoff": "2026-12-27T18:00:00+00:00",
+      "injury_watch": true
+    },
+    {
+      "player_id": "13268",
+      "name": "Alex Anzalone",
+      "position": "LB",
+      "nfl_team": "TB",
+      "lineup_role": "bench",
+      "state": "pending",
+      "kickoff": "2026-12-27T18:00:00+00:00",
+      "injury_watch": true
     },
     {
       "player_id": "17560",
@@ -136,17 +55,7 @@
       "nfl_team": "TEN",
       "lineup_role": "starter",
       "state": "pending",
-      "kickoff": "2026-12-20T18:00:00+00:00",
-      "injury_watch": false
-    },
-    {
-      "player_id": "14995",
-      "name": "Josh Metellus",
-      "position": "S",
-      "nfl_team": "MIN",
-      "lineup_role": "starter",
-      "state": "pending",
-      "kickoff": "2026-12-21T01:20:00+00:00",
+      "kickoff": "2026-12-27T21:05:00+00:00",
       "injury_watch": false
     },
     {
@@ -156,28 +65,8 @@
       "nfl_team": "NO",
       "lineup_role": "bench",
       "state": "pending",
-      "kickoff": "2026-12-20T18:00:00+00:00",
+      "kickoff": "2026-12-27T18:00:00+00:00",
       "injury_watch": true
-    },
-    {
-      "player_id": "16222",
-      "name": "Tucker Kraft",
-      "position": "TE",
-      "nfl_team": "GB",
-      "lineup_role": "bench",
-      "state": "unavailable",
-      "kickoff": "2026-12-20T18:00:00+00:00",
-      "injury_watch": true
-    },
-    {
-      "player_id": "14073",
-      "name": "Josh Jacobs",
-      "position": "RB",
-      "nfl_team": "GB",
-      "lineup_role": "starter",
-      "state": "eligible",
-      "kickoff": "2026-12-20T18:00:00+00:00",
-      "injury_watch": false
     },
     {
       "player_id": "14157",
@@ -186,21 +75,21 @@
       "nfl_team": "DAL",
       "lineup_role": "starter",
       "state": "pending",
-      "kickoff": "2026-12-20T21:25:00+00:00",
+      "kickoff": "2026-12-28T01:20:00+00:00",
       "injury_watch": false
     },
     {
-      "player_id": "17379",
-      "name": "Easton Mascarenas-Arnold",
-      "position": "LB",
-      "nfl_team": "CLE",
+      "player_id": "17624",
+      "name": "Will Lee",
+      "position": "CB",
+      "nfl_team": "CAR",
       "lineup_role": "starter",
-      "state": "eligible",
-      "kickoff": "2026-12-20T18:00:00+00:00",
+      "state": "pending",
+      "kickoff": "2026-12-27T18:00:00+00:00",
       "injury_watch": false
     }
   ],
-  "pregame_news_checked_at": "2026-12-21T04:56:52.159874+00:00",
+  "pregame_news_checked_at": "2026-12-27T06:24:39.020887+00:00",
   "pending_batch": null,
   "notified_keys": [],
   "last_accepted": null
