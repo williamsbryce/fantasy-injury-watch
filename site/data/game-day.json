@@ -3,8 +3,8 @@
   "season": 2026,
   "week": 16,
   "date": "2026-12-27",
-  "checked_at": "2026-12-27T19:58:37.550251+00:00",
-  "official_confirmed_at": "2026-12-27T19:58:37.550251+00:00",
+  "checked_at": "2026-12-27T20:56:00.916553+00:00",
+  "official_confirmed_at": "2026-12-27T20:56:00.916553+00:00",
   "source": "https://www.nfl.com/news/nfl-week-16-inactives-players-ruled-out-sunday-2026-season",
   "confirmed_teams": [
     "ARI",
@@ -12,12 +12,15 @@
     "BAL",
     "CAR",
     "CLE",
+    "KC",
     "LAC",
+    "LV",
     "MIA",
     "NE",
     "NO",
     "NYJ",
     "PIT",
+    "SF",
     "TB",
     "TEN"
   ],
@@ -38,7 +41,7 @@
       "position": "LB",
       "nfl_team": "KC",
       "lineup_role": "starter",
-      "state": "pending",
+      "state": "eligible",
       "kickoff": "2026-12-27T21:25:00+00:00",
       "injury_watch": false
     },
@@ -93,7 +96,7 @@
       "injury_watch": false
     }
   ],
-  "pregame_news_checked_at": "2026-12-27T19:58:37.550251+00:00",
+  "pregame_news_checked_at": "2026-12-27T20:56:00.916553+00:00",
   "pending_batch": null,
   "notified_keys": [],
   "last_accepted": null
