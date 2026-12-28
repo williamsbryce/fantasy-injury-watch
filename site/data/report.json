@@ -140,9 +140,9 @@
           "lineup_role": "bench",
           "news": [
             {
-              "title": "Zach Charbonnet: Ruled out for Week 16",
-              "published": "December 24, 2026",
-              "url": "https://www.rotowire.com/football/headlines/zach-charbonnet-injury-ruled-out-for-week-16-655038",
+              "title": "Zach Charbonnet: Has chance to play Sunday",
+              "published": "December 28, 2026",
+              "url": "https://www.rotowire.com/football/headlines/zach-charbonnet-injury-has-chance-to-play-sunday-655686",
               "source": "RotoWire"
             }
           ]
@@ -166,9 +166,9 @@
           "lineup_role": "starter",
           "news": [
             {
-              "title": "Amon-Ra St. Brown: Week 16 status still TBD",
-              "published": "December 27, 2026",
-              "url": "https://www.rotowire.com/football/headlines/amon-ra-st-brown-injury-week-16-status-still-tbd-655404",
+              "title": "Amon-Ra St. Brown: Has a chance to play Monday",
+              "published": "December 28, 2026",
+              "url": "https://www.rotowire.com/football/headlines/amon-ra-st-brown-injury-has-a-chance-to-play-monday-655716",
               "source": "RotoWire"
             }
           ]
@@ -183,7 +183,7 @@
         "kickoff": null
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-28T12:18:27.749250+00:00"
+      "news_checked_at": "2026-12-28T22:35:47.225150+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
