@@ -29,14 +29,7 @@
           "source_timestamp": "1798433224",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17541",
           "lineup_role": "bench",
-          "news": [
-            {
-              "title": "Barion Brown: Won't play Week 16",
-              "published": "December 22, 2026",
-              "url": "https://www.rotowire.com/football/headlines/barion-brown-injury-wont-play-week-16-654755",
-              "source": "RotoWire"
-            }
-          ]
+          "news": []
         },
         {
           "key": "40298:10948",
@@ -166,9 +159,9 @@
           "lineup_role": "starter",
           "news": [
             {
-              "title": "Amon-Ra St. Brown: Has a chance to play Monday",
+              "title": "Amon-Ra St. Brown: Has chance to play Monday",
               "published": "December 28, 2026",
-              "url": "https://www.rotowire.com/football/headlines/amon-ra-st-brown-injury-has-a-chance-to-play-monday-655716",
+              "url": "https://www.rotowire.com/football/headlines/amon-ra-st-brown-injury-has-chance-to-play-monday-655716",
               "source": "RotoWire"
             }
           ]
@@ -183,7 +176,7 @@
         "kickoff": null
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-28T22:54:43.761718+00:00"
+      "news_checked_at": "2026-12-29T07:17:44.561965+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
