@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "synced_at": "2026-12-29T17:20:41.695116+00:00",
+  "synced_at": "2026-12-29T23:43:55.652672+00:00",
   "leagues": [
     {
       "id": "40298",
@@ -9,8 +9,8 @@
       "franchise_id": "0001",
       "players_checked": 53,
       "full_roster_count": 59,
-      "feed_timestamp": "1798556466",
-      "synced_at": "2026-12-29T17:20:41.695116+00:00",
+      "feed_timestamp": "1798585263",
+      "synced_at": "2026-12-29T23:43:55.652672+00:00",
       "alerts": [
         {
           "key": "40298:16585",
@@ -26,7 +26,7 @@
           "details": "Ankle",
           "expected_return": "Feb 15, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798556466",
+          "source_timestamp": "1798585263",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16585",
           "lineup_role": "bench",
           "news": []
@@ -45,7 +45,7 @@
           "details": "Knee - MCL",
           "expected_return": "Feb 15, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798556466",
+          "source_timestamp": "1798585263",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16222",
           "lineup_role": "bench",
           "news": []
@@ -64,13 +64,9 @@
           "details": "Knee",
           "expected_return": "Jan 3, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798556466",
+          "source_timestamp": "1798585263",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17541",
           "lineup_role": "bench",
-          "status_change": {
-            "kind": "changed",
-            "previous": "Out"
-          },
           "news": []
         },
         {
@@ -87,13 +83,9 @@
           "details": "Back",
           "expected_return": "Jan 2, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798556466",
+          "source_timestamp": "1798585263",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17072",
           "lineup_role": "bench",
-          "status_change": {
-            "kind": "changed",
-            "previous": "Out"
-          },
           "news": []
         },
         {
@@ -110,13 +102,9 @@
           "details": "Concussion",
           "expected_return": "Jan 3, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798556466",
+          "source_timestamp": "1798585263",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16169",
           "lineup_role": "bench",
-          "status_change": {
-            "kind": "changed",
-            "previous": "Out"
-          },
           "news": [
             {
               "title": "Zach Charbonnet: Has chance to play Sunday",
@@ -128,15 +116,15 @@
         }
       ],
       "lineup": {
-        "state": "submitted",
         "week": 16,
-        "checked_at": "2026-12-29T17:29:31.609959+00:00",
-        "starters_count": 17,
+        "state": "submitted",
+        "checked_at": "2026-12-29T23:43:55.652672+00:00",
         "warning": null,
-        "kickoff": null
+        "kickoff": null,
+        "starters_count": 17
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-29T17:29:37.345170+00:00"
+      "news_checked_at": "2026-12-29T23:43:55.652672+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
