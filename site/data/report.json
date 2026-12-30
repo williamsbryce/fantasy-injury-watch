@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "synced_at": "2026-12-30T17:04:47.706468+00:00",
+  "synced_at": "2026-12-30T23:41:03.131408+00:00",
   "leagues": [
     {
       "id": "40298",
@@ -9,8 +9,8 @@
       "franchise_id": "0001",
       "players_checked": 53,
       "full_roster_count": 61,
-      "feed_timestamp": "1798642865",
-      "synced_at": "2026-12-30T17:04:47.706468+00:00",
+      "feed_timestamp": "1798671665",
+      "synced_at": "2026-12-30T23:41:03.131408+00:00",
       "alerts": [
         {
           "key": "40298:17541",
@@ -21,14 +21,18 @@
           "league": "CFFL Dynasty",
           "league_id": "40298",
           "roster_status": "ROSTER",
-          "status": "Doubtful",
+          "status": "Questionable",
           "group": "watch",
           "details": "Knee",
           "expected_return": "Jan 3, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798642865",
+          "source_timestamp": "1798671665",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17541",
           "lineup_role": "bench",
+          "status_change": {
+            "kind": "changed",
+            "previous": "Doubtful"
+          },
           "news": []
         },
         {
@@ -45,17 +49,94 @@
           "details": "Hip",
           "expected_return": "Jan 3, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798642865",
+          "source_timestamp": "1798671665",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14871",
+          "lineup_role": "starter",
+          "news": [
+            {
+              "title": "Colby Parkinson: Deemed limited to open Week 17 prep",
+              "published": "December 30, 2026",
+              "url": "https://www.rotowire.com/football/headlines/colby-parkinson-injury-deemed-limited-to-open-week-17-prep-656027",
+              "source": "RotoWire"
+            }
+          ]
+        },
+        {
+          "key": "40298:16352",
+          "player_id": "16352",
+          "name": "DeMarcco Hellams",
+          "position": "S",
+          "nfl_team": "ATL",
+          "league": "CFFL Dynasty",
+          "league_id": "40298",
+          "roster_status": "ROSTER",
+          "status": "Questionable",
+          "group": "watch",
+          "details": "Foot",
+          "expected_return": "Jan 3, 2027",
+          "source": "MyFantasyLeague injury feed",
+          "source_timestamp": "1798671665",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16352",
           "lineup_role": "starter",
           "status_change": {
             "kind": "new"
           },
           "news": [
             {
-              "title": "Colby Parkinson: Nursing hip injury",
-              "published": "December 28, 2026",
-              "url": "https://www.rotowire.com/football/headlines/colby-parkinson-injury-nursing-hip-injury-655721",
+              "title": "DeMarcco Hellams: Begins Week 17 prep with limited practice",
+              "published": "December 30, 2026",
+              "url": "https://www.rotowire.com/football/headlines/demarcco-hellams-injury-begins-week-17-prep-with-limited-practice-656026",
+              "source": "RotoWire"
+            }
+          ]
+        },
+        {
+          "key": "40298:14907",
+          "player_id": "14907",
+          "name": "Grant Delpit",
+          "position": "S",
+          "nfl_team": "CLE",
+          "league": "CFFL Dynasty",
+          "league_id": "40298",
+          "roster_status": "ROSTER",
+          "status": "Questionable",
+          "group": "watch",
+          "details": "Ribs",
+          "expected_return": "Jan 3, 2027",
+          "source": "MyFantasyLeague injury feed",
+          "source_timestamp": "1798671665",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14907",
+          "lineup_role": "bench",
+          "status_change": {
+            "kind": "new"
+          },
+          "news": []
+        },
+        {
+          "key": "40298:14157",
+          "player_id": "14157",
+          "name": "Quinnen Williams",
+          "position": "DT",
+          "nfl_team": "DAL",
+          "league": "CFFL Dynasty",
+          "league_id": "40298",
+          "roster_status": "ROSTER",
+          "status": "Questionable",
+          "group": "watch",
+          "details": "Ribs",
+          "expected_return": "Jan 3, 2027",
+          "source": "MyFantasyLeague injury feed",
+          "source_timestamp": "1798671665",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14157",
+          "lineup_role": "starter",
+          "status_change": {
+            "kind": "new"
+          },
+          "news": [
+            {
+              "title": "Quinnen Williams: Managing injury to ribs",
+              "published": "December 30, 2026",
+              "url": "https://www.rotowire.com/football/headlines/quinnen-williams-injury-managing-injury-to-ribs-656039",
               "source": "RotoWire"
             }
           ]
@@ -74,7 +155,7 @@
           "details": "Back",
           "expected_return": "Jan 2, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798642865",
+          "source_timestamp": "1798671665",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17072",
           "lineup_role": "bench",
           "news": []
@@ -93,29 +174,29 @@
           "details": "Concussion",
           "expected_return": "Jan 3, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798642865",
+          "source_timestamp": "1798671665",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16169",
           "lineup_role": "bench",
           "news": [
             {
-              "title": "Zach Charbonnet: Has chance to play Sunday",
-              "published": "December 28, 2026",
-              "url": "https://www.rotowire.com/football/headlines/zach-charbonnet-injury-has-chance-to-play-sunday-655686",
+              "title": "Zach Charbonnet: Slated to practice Wednesday",
+              "published": "December 30, 2026",
+              "url": "https://www.rotowire.com/football/headlines/zach-charbonnet-injury-slated-to-practice-wednesday-655994",
               "source": "RotoWire"
             }
           ]
         }
       ],
       "lineup": {
-        "state": "submitted",
         "week": 17,
-        "checked_at": "2026-12-30T17:15:37.000528+00:00",
-        "starters_count": 17,
+        "state": "submitted",
+        "checked_at": "2026-12-30T23:41:03.131408+00:00",
         "warning": null,
-        "kickoff": null
+        "kickoff": null,
+        "starters_count": 17
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-30T17:15:39.365211+00:00"
+      "news_checked_at": "2026-12-30T23:41:03.131408+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
