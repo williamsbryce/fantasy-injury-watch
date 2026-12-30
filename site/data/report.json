@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "synced_at": "2026-12-29T23:43:55.652672+00:00",
+  "synced_at": "2026-12-30T17:04:47.706468+00:00",
   "leagues": [
     {
       "id": "40298",
@@ -8,48 +8,10 @@
       "platform": "MyFantasyLeague",
       "franchise_id": "0001",
       "players_checked": 53,
-      "full_roster_count": 59,
-      "feed_timestamp": "1798585263",
-      "synced_at": "2026-12-29T23:43:55.652672+00:00",
+      "full_roster_count": 61,
+      "feed_timestamp": "1798642865",
+      "synced_at": "2026-12-30T17:04:47.706468+00:00",
       "alerts": [
-        {
-          "key": "40298:16585",
-          "player_id": "16585",
-          "name": "Joe Milton",
-          "position": "QB",
-          "nfl_team": "PHI",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "IR",
-          "group": "action",
-          "details": "Ankle",
-          "expected_return": "Feb 15, 2027",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798585263",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16585",
-          "lineup_role": "bench",
-          "news": []
-        },
-        {
-          "key": "40298:16222",
-          "player_id": "16222",
-          "name": "Tucker Kraft",
-          "position": "TE",
-          "nfl_team": "GBP",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "IR",
-          "group": "action",
-          "details": "Knee - MCL",
-          "expected_return": "Feb 15, 2027",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798585263",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16222",
-          "lineup_role": "bench",
-          "news": []
-        },
         {
           "key": "40298:17541",
           "player_id": "17541",
@@ -64,10 +26,39 @@
           "details": "Knee",
           "expected_return": "Jan 3, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798585263",
+          "source_timestamp": "1798642865",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17541",
           "lineup_role": "bench",
           "news": []
+        },
+        {
+          "key": "40298:14871",
+          "player_id": "14871",
+          "name": "Colby Parkinson",
+          "position": "TE",
+          "nfl_team": "LAR",
+          "league": "CFFL Dynasty",
+          "league_id": "40298",
+          "roster_status": "ROSTER",
+          "status": "Questionable",
+          "group": "watch",
+          "details": "Hip",
+          "expected_return": "Jan 3, 2027",
+          "source": "MyFantasyLeague injury feed",
+          "source_timestamp": "1798642865",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14871",
+          "lineup_role": "starter",
+          "status_change": {
+            "kind": "new"
+          },
+          "news": [
+            {
+              "title": "Colby Parkinson: Nursing hip injury",
+              "published": "December 28, 2026",
+              "url": "https://www.rotowire.com/football/headlines/colby-parkinson-injury-nursing-hip-injury-655721",
+              "source": "RotoWire"
+            }
+          ]
         },
         {
           "key": "40298:17072",
@@ -83,7 +74,7 @@
           "details": "Back",
           "expected_return": "Jan 2, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798585263",
+          "source_timestamp": "1798642865",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17072",
           "lineup_role": "bench",
           "news": []
@@ -102,7 +93,7 @@
           "details": "Concussion",
           "expected_return": "Jan 3, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798585263",
+          "source_timestamp": "1798642865",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16169",
           "lineup_role": "bench",
           "news": [
@@ -116,15 +107,15 @@
         }
       ],
       "lineup": {
-        "state": "submitted",
         "week": 17,
-        "checked_at": "2026-12-30T07:06:35.032779+00:00",
-        "starters_count": 17,
+        "state": "submitted",
+        "checked_at": "2026-12-30T17:04:47.706468+00:00",
         "warning": null,
-        "kickoff": null
+        "kickoff": null,
+        "starters_count": 17
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-30T07:06:41.189182+00:00"
+      "news_checked_at": "2026-12-30T17:04:47.706468+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
