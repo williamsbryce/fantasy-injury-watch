@@ -179,24 +179,24 @@
           "lineup_role": "bench",
           "news": [
             {
-              "title": "Zach Charbonnet: Slated to practice Wednesday",
+              "title": "Zach Charbonnet: Logs full practice Wednesday",
               "published": "December 30, 2026",
-              "url": "https://www.rotowire.com/football/headlines/zach-charbonnet-injury-slated-to-practice-wednesday-655994",
+              "url": "https://www.rotowire.com/football/headlines/zach-charbonnet-injury-logs-full-practice-wednesday-656047",
               "source": "RotoWire"
             }
           ]
         }
       ],
       "lineup": {
-        "week": 17,
         "state": "submitted",
-        "checked_at": "2026-12-30T23:41:03.131408+00:00",
+        "week": 17,
+        "checked_at": "2026-12-30T23:56:52.660064+00:00",
+        "starters_count": 17,
         "warning": null,
-        "kickoff": null,
-        "starters_count": 17
+        "kickoff": null
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-30T23:41:03.131408+00:00"
+      "news_checked_at": "2026-12-30T23:56:55.238804+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
