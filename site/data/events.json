@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T19:52:10+00:00",
+  "updated_at": "2026-12-31T23:41:34+00:00",
   "events": [
+    {
+      "id": "53056951889-digest-20261231",
+      "timestamp": "2026-12-31T23:41:34+00:00",
+      "kind": "email",
+      "status": "success",
+      "title": "Scheduled injury summary accepted",
+      "detail": "Thursday injury summary accepted by Resend; inbox delivery not verified.",
+      "run_url": "https://github.com/williamsbryce/fantasy-injury-watch/actions/runs/53056951889"
+    },
     {
       "id": "52162593238-digest-20261227",
       "timestamp": "2026-12-27T19:52:10+00:00",
