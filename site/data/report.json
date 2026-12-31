@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "synced_at": "2026-12-31T06:35:56.677892+00:00",
+  "synced_at": "2026-12-31T23:40:27.124305+00:00",
   "leagues": [
     {
       "id": "40298",
@@ -9,8 +9,8 @@
       "franchise_id": "0001",
       "players_checked": 53,
       "full_roster_count": 61,
-      "feed_timestamp": "1798692422",
-      "synced_at": "2026-12-31T06:35:56.677892+00:00",
+      "feed_timestamp": "1798758064",
+      "synced_at": "2026-12-31T23:40:27.124305+00:00",
       "alerts": [
         {
           "key": "40298:17541",
@@ -26,7 +26,7 @@
           "details": "Knee",
           "expected_return": "Jan 3, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798692422",
+          "source_timestamp": "1798758064",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17541",
           "lineup_role": "bench",
           "news": []
@@ -45,7 +45,7 @@
           "details": "Hip",
           "expected_return": "Jan 3, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798692422",
+          "source_timestamp": "1798758064",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14871",
           "lineup_role": "starter",
           "news": [
@@ -71,7 +71,7 @@
           "details": "Foot",
           "expected_return": "Jan 3, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798692422",
+          "source_timestamp": "1798758064",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16352",
           "lineup_role": "starter",
           "news": [
@@ -97,12 +97,9 @@
           "details": "Shoulder",
           "expected_return": "Jan 3, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798692422",
+          "source_timestamp": "1798758064",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16432",
           "lineup_role": "bench",
-          "status_change": {
-            "kind": "new"
-          },
           "news": [
             {
               "title": "Emanuel Wilson: Has shoulder injury",
@@ -126,7 +123,7 @@
           "details": "Ribs",
           "expected_return": "Jan 3, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798692422",
+          "source_timestamp": "1798758064",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14907",
           "lineup_role": "bench",
           "news": []
@@ -145,17 +142,43 @@
           "details": "Neck",
           "expected_return": "Jan 3, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798692422",
+          "source_timestamp": "1798758064",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17123",
+          "lineup_role": "bench",
+          "news": [
+            {
+              "title": "Jihaad Campbell: Limited in Wednesday's session",
+              "published": "December 30, 2026",
+              "url": "https://www.rotowire.com/football/headlines/jihaad-campbell-injury-limited-in-wednesdays-session-656056",
+              "source": "RotoWire"
+            }
+          ]
+        },
+        {
+          "key": "40298:14073",
+          "player_id": "14073",
+          "name": "Josh Jacobs",
+          "position": "RB",
+          "nfl_team": "GBP",
+          "league": "CFFL Dynasty",
+          "league_id": "40298",
+          "roster_status": "ROSTER",
+          "status": "Questionable",
+          "group": "watch",
+          "details": "Quadriceps",
+          "expected_return": "Jan 4, 2027",
+          "source": "MyFantasyLeague injury feed",
+          "source_timestamp": "1798758064",
+          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14073",
           "lineup_role": "bench",
           "status_change": {
             "kind": "new"
           },
           "news": [
             {
-              "title": "Jihaad Campbell: Limited in Wednesday's session",
-              "published": "December 30, 2026",
-              "url": "https://www.rotowire.com/football/headlines/jihaad-campbell-injury-limited-in-wednesdays-session-656056",
+              "title": "Josh Jacobs: Tending to quad issue",
+              "published": "December 31, 2026",
+              "url": "https://www.rotowire.com/football/headlines/josh-jacobs-injury-tending-to-quad-issue-656192",
               "source": "RotoWire"
             }
           ]
@@ -174,7 +197,7 @@
           "details": "Ribs",
           "expected_return": "Jan 3, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798692422",
+          "source_timestamp": "1798758064",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14157",
           "lineup_role": "starter",
           "news": [
@@ -200,7 +223,7 @@
           "details": "Back",
           "expected_return": "Jan 2, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798692422",
+          "source_timestamp": "1798758064",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17072",
           "lineup_role": "bench",
           "news": []
@@ -219,9 +242,9 @@
           "details": "Concussion",
           "expected_return": "Jan 3, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798692422",
+          "source_timestamp": "1798758064",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16169",
-          "lineup_role": "bench",
+          "lineup_role": "starter",
           "news": [
             {
               "title": "Zach Charbonnet: Logs full practice Wednesday",
@@ -233,15 +256,15 @@
         }
       ],
       "lineup": {
-        "state": "submitted",
         "week": 17,
-        "checked_at": "2026-12-31T17:28:12.141461+00:00",
-        "starters_count": 17,
+        "state": "submitted",
+        "checked_at": "2026-12-31T23:40:27.124305+00:00",
         "warning": null,
-        "kickoff": null
+        "kickoff": null,
+        "starters_count": 17
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2026-12-31T17:28:24.809902+00:00"
+      "news_checked_at": "2026-12-31T23:40:27.124305+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
