@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "synced_at": "2027-01-01T03:17:18.415928+00:00",
+  "synced_at": "2027-01-01T03:36:58.614472+00:00",
   "leagues": [
     {
       "id": "40298",
@@ -10,7 +10,7 @@
       "players_checked": 53,
       "full_roster_count": 61,
       "feed_timestamp": "1798765153",
-      "synced_at": "2027-01-01T03:17:18.415928+00:00",
+      "synced_at": "2027-01-01T03:36:58.614472+00:00",
       "alerts": [
         {
           "key": "40298:17541",
@@ -203,13 +203,13 @@
       "lineup": {
         "week": 17,
         "state": "submitted",
-        "checked_at": "2027-01-01T03:17:18.415928+00:00",
+        "checked_at": "2027-01-01T03:36:58.614472+00:00",
         "warning": null,
         "kickoff": null,
         "starters_count": 17
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2027-01-01T03:17:18.415928+00:00"
+      "news_checked_at": "2027-01-01T03:36:58.614472+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
