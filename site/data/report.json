@@ -50,9 +50,9 @@
           "lineup_role": "bench",
           "news": [
             {
-              "title": "Colby Parkinson: Downgrades to DNP on Thursday",
-              "published": "December 31, 2026",
-              "url": "https://www.rotowire.com/football/headlines/colby-parkinson-injury-downgrades-to-dnp-on-thursday-656212",
+              "title": "Colby Parkinson: Cleared for Week 17 action",
+              "published": "January 1, 2027",
+              "url": "https://www.rotowire.com/football/headlines/colby-parkinson-news-cleared-for-week-17-action-656306",
               "source": "RotoWire"
             }
           ]
@@ -100,7 +100,14 @@
           "source_timestamp": "1798822863",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14907",
           "lineup_role": "bench",
-          "news": []
+          "news": [
+            {
+              "title": "Grant Delpit: Questionable for Week 17",
+              "published": "January 1, 2027",
+              "url": "https://www.rotowire.com/football/headlines/grant-delpit-injury-questionable-for-week-17-656346",
+              "source": "RotoWire"
+            }
+          ]
         },
         {
           "key": "40298:14073",
@@ -192,9 +199,9 @@
           "lineup_role": "starter",
           "news": [
             {
-              "title": "Zach Charbonnet: Another full practice",
-              "published": "December 31, 2026",
-              "url": "https://www.rotowire.com/football/headlines/zach-charbonnet-injury-another-full-practice-656211",
+              "title": "Zach Charbonnet: Clears concussion protocol",
+              "published": "January 1, 2027",
+              "url": "https://www.rotowire.com/football/headlines/zach-charbonnet-news-clears-concussion-protocol-656324",
               "source": "RotoWire"
             }
           ]
@@ -209,7 +216,7 @@
         "kickoff": null
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2027-01-01T17:40:25.070736+00:00"
+      "news_checked_at": "2027-01-01T23:47:35.617732+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
