@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "synced_at": "2027-01-01T17:31:00.660131+00:00",
+  "synced_at": "2027-01-02T06:35:26.341563+00:00",
   "leagues": [
     {
       "id": "40298",
@@ -9,80 +9,9 @@
       "franchise_id": "0001",
       "players_checked": 53,
       "full_roster_count": 61,
-      "feed_timestamp": "1798822863",
-      "synced_at": "2027-01-01T17:31:00.660131+00:00",
+      "feed_timestamp": "1798865223",
+      "synced_at": "2027-01-02T06:35:26.341563+00:00",
       "alerts": [
-        {
-          "key": "40298:17541",
-          "player_id": "17541",
-          "name": "Barion Brown",
-          "position": "WR",
-          "nfl_team": "NOS",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "Questionable",
-          "group": "watch",
-          "details": "Knee",
-          "expected_return": "Jan 3, 2027",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798822863",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17541",
-          "lineup_role": "bench",
-          "news": []
-        },
-        {
-          "key": "40298:14871",
-          "player_id": "14871",
-          "name": "Colby Parkinson",
-          "position": "TE",
-          "nfl_team": "LAR",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "Questionable",
-          "group": "watch",
-          "details": "Hip",
-          "expected_return": "Jan 3, 2027",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798822863",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14871",
-          "lineup_role": "bench",
-          "news": [
-            {
-              "title": "Colby Parkinson: Cleared for Week 17 action",
-              "published": "January 1, 2027",
-              "url": "https://www.rotowire.com/football/headlines/colby-parkinson-news-cleared-for-week-17-action-656306",
-              "source": "RotoWire"
-            }
-          ]
-        },
-        {
-          "key": "40298:16352",
-          "player_id": "16352",
-          "name": "DeMarcco Hellams",
-          "position": "S",
-          "nfl_team": "ATL",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "Questionable",
-          "group": "watch",
-          "details": "Foot",
-          "expected_return": "Jan 3, 2027",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798822863",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16352",
-          "lineup_role": "starter",
-          "news": [
-            {
-              "title": "DeMarcco Hellams: Begins Week 17 prep with limited practice",
-              "published": "December 30, 2026",
-              "url": "https://www.rotowire.com/football/headlines/demarcco-hellams-injury-begins-week-17-prep-with-limited-practice-656026",
-              "source": "RotoWire"
-            }
-          ]
-        },
         {
           "key": "40298:14907",
           "player_id": "14907",
@@ -97,7 +26,7 @@
           "details": "Ribs",
           "expected_return": "Jan 3, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798822863",
+          "source_timestamp": "1798865223",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14907",
           "lineup_role": "bench",
           "news": [
@@ -123,7 +52,7 @@
           "details": "Quadriceps",
           "expected_return": "Jan 4, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798822863",
+          "source_timestamp": "1798865223",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14073",
           "lineup_role": "bench",
           "news": [
@@ -131,32 +60,6 @@
               "title": "Josh Jacobs: Not practicing Friday",
               "published": "January 1, 2027",
               "url": "https://www.rotowire.com/football/headlines/josh-jacobs-injury-not-practicing-friday-656275",
-              "source": "RotoWire"
-            }
-          ]
-        },
-        {
-          "key": "40298:14157",
-          "player_id": "14157",
-          "name": "Quinnen Williams",
-          "position": "DT",
-          "nfl_team": "DAL",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "Questionable",
-          "group": "watch",
-          "details": "Ribs",
-          "expected_return": "Jan 3, 2027",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798822863",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14157",
-          "lineup_role": "starter",
-          "news": [
-            {
-              "title": "Quinnen Williams: Remains limited Thursday",
-              "published": "December 31, 2026",
-              "url": "https://www.rotowire.com/football/headlines/quinnen-williams-injury-remains-limited-thursday-656232",
               "source": "RotoWire"
             }
           ]
@@ -175,48 +78,22 @@
           "details": "Back",
           "expected_return": "Jan 2, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798822863",
+          "source_timestamp": "1798865223",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17072",
           "lineup_role": "bench",
           "news": []
-        },
-        {
-          "key": "40298:16169",
-          "player_id": "16169",
-          "name": "Zach Charbonnet",
-          "position": "RB",
-          "nfl_team": "SEA",
-          "league": "CFFL Dynasty",
-          "league_id": "40298",
-          "roster_status": "ROSTER",
-          "status": "Questionable",
-          "group": "watch",
-          "details": "Concussion",
-          "expected_return": "Jan 3, 2027",
-          "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798822863",
-          "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=16169",
-          "lineup_role": "starter",
-          "news": [
-            {
-              "title": "Zach Charbonnet: Clears concussion protocol",
-              "published": "January 1, 2027",
-              "url": "https://www.rotowire.com/football/headlines/zach-charbonnet-news-clears-concussion-protocol-656324",
-              "source": "RotoWire"
-            }
-          ]
         }
       ],
       "lineup": {
-        "state": "submitted",
         "week": 17,
-        "checked_at": "2027-01-02T00:01:45.258029+00:00",
-        "starters_count": 17,
+        "state": "submitted",
+        "checked_at": "2027-01-02T06:35:26.341563+00:00",
         "warning": null,
-        "kickoff": null
+        "kickoff": null,
+        "starters_count": 17
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2027-01-02T00:01:56.555001+00:00"
+      "news_checked_at": "2027-01-02T06:35:26.341563+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
