@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "synced_at": "2027-01-02T06:35:26.341563+00:00",
+  "synced_at": "2027-01-02T16:21:16.589985+00:00",
   "leagues": [
     {
       "id": "40298",
@@ -9,8 +9,8 @@
       "franchise_id": "0001",
       "players_checked": 53,
       "full_roster_count": 61,
-      "feed_timestamp": "1798865223",
-      "synced_at": "2027-01-02T06:35:26.341563+00:00",
+      "feed_timestamp": "1798902064",
+      "synced_at": "2027-01-02T16:21:16.589985+00:00",
       "alerts": [
         {
           "key": "40298:14907",
@@ -26,7 +26,7 @@
           "details": "Ribs",
           "expected_return": "Jan 3, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798865223",
+          "source_timestamp": "1798902064",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14907",
           "lineup_role": "bench",
           "news": [
@@ -52,7 +52,7 @@
           "details": "Quadriceps",
           "expected_return": "Jan 4, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798865223",
+          "source_timestamp": "1798902064",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=14073",
           "lineup_role": "bench",
           "news": [
@@ -78,22 +78,22 @@
           "details": "Back",
           "expected_return": "Jan 2, 2027",
           "source": "MyFantasyLeague injury feed",
-          "source_timestamp": "1798865223",
+          "source_timestamp": "1798902064",
           "mfl_news_url": "https://www.myfantasyleague.com/2026/news_articles?L=40298&PLAYERS=17072",
           "lineup_role": "bench",
           "news": []
         }
       ],
       "lineup": {
-        "state": "submitted",
         "week": 17,
-        "checked_at": "2027-01-02T06:59:00.023780+00:00",
-        "starters_count": 17,
+        "state": "submitted",
+        "checked_at": "2027-01-02T16:21:16.589985+00:00",
         "warning": null,
-        "kickoff": null
+        "kickoff": null,
+        "starters_count": 17
       },
       "news_source": "RotoWire",
-      "news_checked_at": "2027-01-02T06:59:02.460049+00:00"
+      "news_checked_at": "2027-01-02T16:21:16.589985+00:00"
     }
   ],
   "sent_digest_date": "2026-11-19",
